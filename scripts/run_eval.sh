@@ -14,6 +14,7 @@ shift 3
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 py="${OPENNERO_PYTHON:-python3}"
+EVAL_ENV="${EVAL_ENV:-tidy_eval_env_v2.py}"
 venv_root="$(cd "$(dirname "$py")/.." 2>/dev/null && pwd || true)"
 export HEADLESS=1 CUDA_DEVICE_ORDER=PCI_BUS_ID
 export VK_DRIVER_FILES=/usr/share/vulkan/icd.d/nvidia_icd.json
@@ -24,7 +25,7 @@ if [[ -n "$venv_root" && -d "$venv_root/lib/python3.12/site-packages/isaacsim/ex
 fi
 export CUDA_VISIBLE_DEVICES="$gpu" OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 OMNI_KIT_ACCEPT_EULA=YES
 
-"$py" -u "$root/scripts/tidy_eval_env_v2.py" --device cuda:0 \
+"$py" -u "$root/scripts/$EVAL_ENV" --device cuda:0 \
     --layout "$layout" --output "$out" "$@"
 status=$?
 echo "EVAL_EXIT $status"

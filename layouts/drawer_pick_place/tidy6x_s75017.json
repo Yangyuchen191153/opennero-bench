@@ -1,0 +1,110 @@
+{
+ "name": "tidy6x_s75017",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    0.16
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "stapler_blue",
+   "xy": [
+    0.271,
+    0.317
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "usb_drive",
+   "layer": "top",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "eraser_2b",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "stapler_blue": "stationery",
+  "usb_drive": "electronics",
+  "lipstick": "medicine",
+  "eraser_2b": "stationery"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "medicine",
+  "bottom": "stationery"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": []
+  },
+  {
+   "layer": "mid",
+   "objects": []
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "stapler_blue"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 75017,
+  "lighting": {
+   "scene_dome_intensity": 784.474,
+   "demo_dome_intensity": 211.482,
+   "demo_key_intensity": 941.783,
+   "demo_key_rotate_xyz_deg": [
+    -29.744,
+    -36.648,
+    5.491
+   ],
+   "demo_key_color": [
+    0.906,
+    0.973,
+    0.992
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.806,
+    0.847,
+    0.822
+   ],
+   "table_roughness": 0.438,
+   "table_texture": "oak_veneer_01",
+   "table_tile": 0.784
+  }
+ }
+}

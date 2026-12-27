@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props_v5.py"
+    }
+    defaultPrim = "stapler_link"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "stapler_link" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "stapler_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.000047, 0.00014, 0.00014, 0, 0, 0]
+            point3f physics:centerOfMass = (0, 0, 0.0225)
+            float3 physics:diagonalInertia = (0.000047, 0.00014, 0.00014)
+            float physics:mass = 0.14
+
+            over "cube" (
+                prepend apiSchemas = ["NewtonCollisionAPI"]
+            )
+            {
+            }
+
+        }
+    }
+}

@@ -1,0 +1,142 @@
+{
+ "name": "tidy6x_s75018",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    -0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "stapler",
+   "xy": [
+    0.28,
+    0.051
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid",
+   "handover": {
+    "xy": [
+     0.26,
+     0.0
+    ],
+    "yaws": [
+     90.0
+    ],
+    "give_yaws": [
+     -90.0,
+     -45.0,
+     -30.0
+    ],
+    "no_fallback": false,
+    "no_nominal": true
+   },
+   "pick_yaws": [
+    -60.0,
+    -45.0
+   ],
+   "no_nominal": true
+  },
+  {
+   "asset": "tissue_pack",
+   "xy": [
+    0.298,
+    -0.33
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "lip_balm",
+   "layer": "top",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "tape_roll",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "usb_white",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "stapler": "stationery",
+  "tissue_pack": "medicine",
+  "lip_balm": "medicine",
+  "tape_roll": "stationery",
+  "usb_white": "electronics"
+ },
+ "drawer_categories": {
+  "top": "medicine",
+  "mid": "stationery",
+  "bottom": "electronics"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "tissue_pack"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "stapler"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": []
+  }
+ ],
+ "visual": {
+  "seed": 75018,
+  "lighting": {
+   "scene_dome_intensity": 873.304,
+   "demo_dome_intensity": 129.939,
+   "demo_key_intensity": 642.692,
+   "demo_key_rotate_xyz_deg": [
+    -25.055,
+    -24.727,
+    29.216
+   ],
+   "demo_key_color": [
+    0.859,
+    0.945,
+    0.998
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.813,
+    0.834,
+    0.847
+   ],
+   "table_roughness": 0.366
+  }
+ }
+}

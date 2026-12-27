@@ -1,0 +1,125 @@
+{
+ "name": "tidy6x_s75021",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "stapler_blue",
+   "xy": [
+    0.245,
+    0.327
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "computer_mouse",
+   "xy": [
+    0.298,
+    0.033
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid",
+   "pick_yaws": [
+    -45.0
+   ],
+   "no_nominal": true
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "lipstick",
+   "layer": "top",
+   "xy": [
+    0.625,
+    0.285
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "battery_box",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    0.285
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "eraser_2b",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    0.285
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "stapler_blue": "stationery",
+  "computer_mouse": "electronics",
+  "lipstick": "medicine",
+  "battery_box": "electronics",
+  "eraser_2b": "stationery"
+ },
+ "drawer_categories": {
+  "top": "medicine",
+  "mid": "electronics",
+  "bottom": "stationery"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": []
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "computer_mouse"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "stapler_blue"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 75021,
+  "lighting": {
+   "scene_dome_intensity": 756.24,
+   "demo_dome_intensity": 119.435,
+   "demo_key_intensity": 885.136,
+   "demo_key_rotate_xyz_deg": [
+    -44.833,
+    -25.065,
+    19.827
+   ],
+   "demo_key_color": [
+    0.91,
+    0.944,
+    0.957
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.838,
+    0.875,
+    0.845
+   ],
+   "table_roughness": 0.36
+  }
+ }
+}
