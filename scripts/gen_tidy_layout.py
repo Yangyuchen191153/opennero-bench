@@ -30,14 +30,14 @@ PROJECT = Path(__file__).resolve().parents[1]
 # every object inside that camera's frame rather than the simulation's default one.
 HEAD_SCENE = PROJECT / 'scenes' / 'opennero_capture_measured_20261217_candidate.usda'
 PROFILE = PROJECT / 'config' / 'camera_capture_profiles_measured_20261217.json'
-PICK_GRID = PROJECT / 'layouts' / 'pick_reach.json'
-FIXTURE_GRID = PROJECT / 'layouts' / 'fixture_reach.json'
-FIXED_FIXTURE_GRID = PROJECT / 'layouts' / 'fixture_reach_fixed_rackvar.json'
+PICK_GRID = PROJECT / 'assets' / 'grids' / 'pick_reach.json'
+FIXTURE_GRID = PROJECT / 'assets' / 'grids' / 'fixture_reach.json'
+FIXED_FIXTURE_GRID = PROJECT / 'assets' / 'grids' / 'fixture_reach_fixed_rackvar.json'
 # A handed-over object spawns on the far side of the centre line from its fixture: the arm
 # on its side carries it to a spot in the middle, and the arm on the fixture's side picks
 # it up there. The spots come from the yawed picks probed over the band around the centre
 # line, with the same grasp the object is picked with anywhere else.
-HANDOVER_GRID = PROJECT / 'layouts' / 'pick_reach_handover.json'
+HANDOVER_GRID = PROJECT / 'assets' / 'grids' / 'pick_reach_handover.json'
 HANDOVER_CHANCE = 0.35
 HANDOVER_SPAWN_Y = (0.12, 0.40)   # |y| of a handed-over object on the giver's side
 HANDOVER_SPAWN_CLEAR = 0.15       # |y| it keeps from the strip another object spawns in
@@ -52,7 +52,7 @@ DRAWER_ASSETS = ("earbuds_case", "lipstick", "medicine_bottle_amber")
 # The second batch of drawer props (scripts/build_table_props_v2.py). They are opt-in:
 # --new-props adds them to the pool and reads the pick-reach grid that covers them.
 NEW_PROPS = ("computer_mouse", "stapler", "tape_roll", "battery_box")
-PICK_GRID_V2 = PROJECT / 'layouts' / 'pick_reach_v2.json'
+PICK_GRID_V2 = PROJECT / 'assets' / 'grids' / 'pick_reach_v2.json'
 LAYERS = ("top", "mid", "bottom")
 # The real table: the cabinet stays on the right and the cup rack on the left, and every
 # drawer takes one kind of object (yellow lipstick, blue earbuds case, red medicine bottle).

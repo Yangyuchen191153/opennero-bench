@@ -38,8 +38,8 @@ from layout_cfg import (ASSETS, CAB_FEET, CABINET_HALF_WIDTH, HANDLE_TIP_DX, MUG
 
 PROJECT = Path(__file__).resolve().parents[1]
 OUT_DIR = PROJECT / 'layouts' / 'drawer_mug_rack'
-FIXTURE_GRID_V2 = OUT_DIR / 'fixture_grid_v2.json'
-USABLE_CELLS_V2 = OUT_DIR / 'usable_cells_v2.json'
+FIXTURE_GRID_V2 = PROJECT / 'assets' / 'grids' / 'fixture_grid_v2.json'
+USABLE_CELLS_V2 = PROJECT / 'assets' / 'grids' / 'usable_cells_v2.json'
 PICK_GRID_V2 = gen.PICK_GRID_V2
 NAME_PREFIX = 'tidy2x'
 
