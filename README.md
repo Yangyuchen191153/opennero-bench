@@ -6,9 +6,9 @@
 </div>
 
 <p align="center">
-  <img src="docs/media/opennero_front.png" width="400" alt="AgileX Open Nero dual-arm robot, front view"/>
+  <img src="docs/media/teaser.jpg" width="100%" alt="OpenNero Bench execution scenes and AgileX Open Nero robot"/>
 </p>
-<p align="center"><i>The AgileX Open Nero dual-arm platform (front view).</i></p>
+<p align="center"><i>OpenNero Bench — diverse bimanual task scenes and the AgileX Open Nero platform.</i></p>
 
 ## Overview
 
