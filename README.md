@@ -99,7 +99,7 @@ EVAL_ENV=tidy_eval_env_v2.py bash scripts/run_eval.sh \
 
 ## Acknowledgements
 
-OpenNero Bench builds on [Isaac Sim](https://developer.nvidia.com/isaac/sim), [Isaac Lab](https://github.com/isaac-sim/IsaacLab), [cuRobo](https://github.com/NVlabs/curobo) and [LeRobot](https://github.com/huggingface/lerobot), and follows benchmark presentation conventions from [RoboTwin](https://github.com/RoboTwin-Platform/RoboTwin) and [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo).
+OpenNero Bench builds on [Isaac Sim](https://developer.nvidia.com/isaac/sim), [Isaac Lab](https://github.com/isaac-sim/IsaacLab), [cuRobo](https://github.com/NVlabs/curobo) and [LeRobot](https://github.com/huggingface/lerobot).
 
 ## License
 
