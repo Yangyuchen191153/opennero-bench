@@ -44,7 +44,7 @@ The policy must grasp and invert a mug with a wrist roll, align and seat it mout
 
 ## Simulation Showcase
 
-Representative verified rollouts shown through the robot's head (top) and left/right wrist (bottom) cameras. Clips are highlight montages; layout links point to the exact scene configurations.
+Each GIF shows a complete verified rollout from start to finish, uniformly time-lapsed for quick viewing through the robot's head (top) and left/right wrist (bottom) cameras. Layout links point to the exact scene configurations.
 
 <table>
   <tr>
