@@ -1,0 +1,125 @@
+robot:
+  name: nero
+  urdf_path: package://uma_description/urdf/nero/urdf/nero_description.urdf
+  base_frame: base_link
+  firmware_version: v121
+  installation_pos:
+    left: left
+    right: right
+  effector_type:
+    left: none
+    right: none
+  speed_percent: 80
+  ee_offset:
+    parent_joint: joint7
+    xyz:
+    - 0.0
+    - 0.0
+    - -0.023
+    rpy:
+    - -1.5708
+    - 0.0
+    - 0.0
+  locked_joints: []
+  collision_pairs:
+  - - 5
+    - 0
+  - - 5
+    - 1
+  - - 5
+    - 2
+  - - 5
+    - 3
+  arm_home_state:
+    left:
+    - -0.08361872446304834
+    - 1.6479049731480062
+    - 1.3228199466715422
+    - -0.2300169421203327
+    - -2.750412008340304
+    - 0.039269908169872414
+    - 1.3547245653979987
+    right:
+    - -0.02858849314766712
+    - 1.575020023584723
+    - 1.6913985781077048
+    - 0.4739267050865402
+    - -0.15348425442038136
+    - -0.007347836150896127
+    - 1.1685328407952436
+ik:
+  enable_hard_delta_q_constraint: true
+  max_delta_q_rad:
+  - 0.03
+  - 0.03
+  - 0.03
+  - 0.03
+  - 0.2
+  - 0.2
+  - 0.2
+  enable_psi_constraint: true
+  psi_weight: 12.0
+  psi_eps: 0.05
+  enable_joint_reference_penalty: false
+  joint_reference_weight: 1.0
+  enable_elbow_side_penalty: false
+  elbow_side_penalty_weight: 2.0
+  elbow_side_penalty_sharpness: 15.0
+  shoulder_frame: shoulder_safety_point
+  elbow_frame: elbow_safety_point
+  wrist_frame: wrist_safety_point
+  singularity_weight: 0.02
+handle:
+  zoom_factor: 1.8
+  horizontal_zoom_factor: 1.8
+  joint_speed_rad_s: 3.9
+  joint_speeds_rad_s:
+  - 3.0
+  - 3.0
+  - 3.0
+  - 3.0
+  - 3.9
+  - 3.9
+  - 3.9
+  gripper_speed_m_s: 0.1
+safety:
+  safety_frames:
+    shoulder_safety_point: joint1
+    elbow_safety_point: joint4
+    wrist_safety_point: joint5
+  virtual_walls: []
+  workspace: null
+  workspace_reference:
+    left:
+      frame: base_link
+      type: box
+      min:
+      - -0.6088166076327022
+      - -0.15029032366793188
+      - 0.14542823975305968
+      max:
+      - -0.18640889764274746
+      - 0.20263382258769008
+      - 0.34998808305913576
+      margin: 0.02
+      protected_frames:
+      - ee
+      - link4
+    right:
+      frame: base_link
+      type: box
+      min:
+      - -0.5837353515789069
+      - -0.24756833188780936
+      - 0.1924702062268073
+      max:
+      - -0.15786157449450058
+      - 0.024195225826701514
+      - 0.5219773834820749
+      margin: 0.02
+      protected_frames:
+      - ee
+      - link4
+commissioning_note: XYZ gains, per-joint speed and gripper speed settings are in handle.
+  Workspace constraints remain disabled. Joint position limits, IK trust region, tracking
+  and freshness guards remain enabled.

@@ -1,0 +1,73 @@
+{
+ "name": "dpp_s70007",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.636,
+    0.129
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "medicine_bottle_amber",
+   "xy": [
+    0.269,
+    0.104
+   ],
+   "yaw_deg": 47.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "glue_stick",
+   "xy": [
+    0.313,
+    -0.31
+   ],
+   "yaw_deg": -24.4,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "earbuds_case",
+   "xy": [
+    0.268,
+    -0.209
+   ],
+   "yaw_deg": 6.2,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70007,
+  "lighting": {
+   "scene_dome_intensity": 914.555,
+   "demo_dome_intensity": 179.154,
+   "demo_key_intensity": 853.331,
+   "demo_key_rotate_xyz_deg": [
+    -32.012,
+    -15.552,
+    32.647
+   ],
+   "demo_key_color": [
+    0.962,
+    0.954,
+    0.888
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.949,
+    0.95,
+    0.949
+   ],
+   "table_roughness": 0.554
+  }
+ }
+}

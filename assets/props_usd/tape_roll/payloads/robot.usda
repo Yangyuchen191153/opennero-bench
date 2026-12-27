@@ -1,0 +1,30 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props.py"
+    }
+    defaultPrim = "tape_link"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "tape_link" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    rel isaac:physics:robotJoints
+    prepend rel isaac:physics:robotLinks = </tape_link/Geometry/tape_link>
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "tape_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+    }
+}

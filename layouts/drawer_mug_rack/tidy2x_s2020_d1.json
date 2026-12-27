@@ -1,0 +1,25 @@
+{
+  "name": "tidy2x_s2020_d1",
+  "storage": {
+    "cabinet": {"xy": [0.52, 0.12], "yaw_deg": 180.0, "feet_m": 0.025},
+    "rack": {"xy": [0.52, -0.28], "yaw_deg": 0.0}
+  },
+  "objects": [
+    {"asset": "mug_pink", "target": "rack", "xy": [0.365, -0.16], "roll_xy": [0.365, -0.16]},
+    {"asset": "battery_box", "target": "cabinet", "layer": "bottom", "xy": [0.25, 0.32]}
+  ],
+  "visual": {
+    "seed": 2020,
+    "lighting": {
+      "scene_dome_intensity": 726.249,
+      "demo_dome_intensity": 117.167,
+      "demo_key_intensity": 846.355,
+      "demo_key_rotate_xyz_deg": [-42.448, -31.829, 11.761],
+      "demo_key_color": [0.981, 0.952, 0.862]
+    },
+    "materials": {
+      "table_color": [0.604, 0.626, 0.626],
+      "table_roughness": 0.453
+    }
+  }
+}

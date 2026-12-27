@@ -1,0 +1,63 @@
+{
+ "name": "dpp_s70004",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.604,
+    -0.14
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "tissue_pack",
+   "xy": [
+    0.278,
+    -0.113
+   ],
+   "yaw_deg": -13.8,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "lipstick",
+   "xy": [
+    0.302,
+    0.132
+   ],
+   "yaw_deg": 28.3,
+   "target": "cabinet",
+   "layer": "bottom"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70004,
+  "lighting": {
+   "scene_dome_intensity": 893.606,
+   "demo_dome_intensity": 162.353,
+   "demo_key_intensity": 890.474,
+   "demo_key_rotate_xyz_deg": [
+    -42.605,
+    -24.603,
+    8.801
+   ],
+   "demo_key_color": [
+    0.85,
+    0.93,
+    0.975
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.751,
+    0.779,
+    0.752
+   ],
+   "table_roughness": 0.891
+  }
+ }
+}

@@ -1,0 +1,9020 @@
+{
+ "note": "reach = at least one probed object offset completes the flow; in_view = handle and open drawer (cabinet) or the peg (rack) inside the 768x480 head camera with 6 px margin. Cabinet reach was probed with the rack at a nominal pose and rack reach with the cabinet at the v1 pose, so joint feasibility of a random pair still has to be validated.",
+ "cabinet": [
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": [
+    "mid"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.62,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.64,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.66,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.68,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": -1,
+   "x": 0.7,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": [
+    "mid"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "mid",
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.62,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": true,
+     "usable": true,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": [
+    "bottom"
+   ]
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.64,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": true,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.66,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.68,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.08,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.12,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.16,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.2,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.24,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.28,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.32,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.36,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.4,
+   "layers": {
+    "top": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "mid": {
+     "reach": true,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 1.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  },
+  {
+   "side": 1,
+   "x": 0.7,
+   "abs_y": 0.44,
+   "layers": {
+    "top": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "mid": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    },
+    "bottom": {
+     "reach": false,
+     "in_view": false,
+     "usable": false,
+     "reach_share": 0.0
+    }
+   },
+   "usable_layers": []
+  }
+ ],
+ "rack": [
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.333
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.75
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.38,
+   "abs_y": 0.52,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.333
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.75
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.4,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.42,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.44,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.46,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.48,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.5,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.52,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.16,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.5
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.54,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.16,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.56,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.2,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.24,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.28,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.32,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.58,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.2,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.24,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.28,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.32,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": -1,
+   "x": 0.6,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.333
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.75
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.38,
+   "abs_y": 0.52,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.333
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.75
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.4,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.42,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.44,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.48,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.46,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 0.667
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": true,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.48,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.44,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.5,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.4,
+   "reach": true,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.52,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.16,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 0.5
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.36,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.54,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.16,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.2,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.24,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.28,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.32,
+   "reach": true,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": true,
+   "reach_share": 1.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.56,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.2,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.24,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.28,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.32,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.58,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.12,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": null
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.16,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.2,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.24,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.28,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.32,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.36,
+   "reach": false,
+   "peg_in_view": true,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.4,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.44,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.48,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  },
+  {
+   "side": 1,
+   "x": 0.6,
+   "abs_y": 0.52,
+   "reach": false,
+   "peg_in_view": false,
+   "full_in_view": false,
+   "usable": false,
+   "reach_share": 0.0
+  }
+ ]
+}

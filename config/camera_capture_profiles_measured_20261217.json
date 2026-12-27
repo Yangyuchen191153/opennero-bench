@@ -1,0 +1,216 @@
+{
+  "version": "measured_hand_eye_20261217_head_aligned_to_device",
+  "fps": 15,
+  "source_camera_scene": "scenes/opennero_capture_wrist_inward5mm_candidate.usda",
+  "candidate_scene": "scenes/opennero_capture_measured_20261217_candidate.usda",
+  "old_handeye_predates_wrist_inversion": true,
+  "camera_status": "measured hand-eye of 2026-12-17; head field of view aligned to the device",
+  "wrist_mount_model": "measured hand-eye calibration of 2026-12-17 in the delivered 640x480 frame; the simulated raw camera adds the 180-degree roll the capture service removes",
+  "cameras": {
+    "right_wrist": {
+      "usb_serial": "408223029413",
+      "raw_size": [
+        848,
+        480
+      ],
+      "output_size": [
+        640,
+        480
+      ],
+      "crop_left": 208,
+      "rotation_degrees": 180,
+      "raw_intrinsics": {
+        "format": "YUYV",
+        "fps": 15,
+        "width": 848,
+        "height": 480,
+        "fx": 604.3836669921875,
+        "fy": 603.8181762695312,
+        "cx": 426.9759216308594,
+        "cy": 248.74752807617188,
+        "distortion": "distortion.inverse_brown_conrady",
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "delivered_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 604.3836669921875,
+        "fy": 603.8181762695312,
+        "cx": 420.0240783691406,
+        "cy": 230.25247192382812
+      },
+      "mount_status": "measured hand-eye calibration of 2026-12-17",
+      "measured_flange_from_delivered_optical": [
+        [
+          0.023043531432660424,
+          0.929924400852464,
+          0.36702807025934403,
+          -0.07323819085825647
+        ],
+        [
+          -0.9996065237439625,
+          0.02730488789370585,
+          -0.0064218989110202615,
+          -0.00943492530182432
+        ],
+        [
+          -0.01599354080944027,
+          -0.36673567019898295,
+          0.9301876987232626,
+          0.03736767293298489
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "held_out_max_position_error_mm": 9.62367926340253,
+      "held_out_max_rotation_error_deg": 1.9349117092359167
+    },
+    "left_wrist": {
+      "usb_serial": "348423024337",
+      "raw_size": [
+        848,
+        480
+      ],
+      "output_size": [
+        640,
+        480
+      ],
+      "crop_left": 208,
+      "rotation_degrees": 180,
+      "raw_intrinsics": {
+        "format": "YUYV",
+        "fps": 15,
+        "width": 848,
+        "height": 480,
+        "fx": 609.144775390625,
+        "fy": 609.7515258789062,
+        "cx": 430.55560302734375,
+        "cy": 254.93533325195312,
+        "distortion": "distortion.inverse_brown_conrady",
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "delivered_intrinsics": {
+        "width": 640,
+        "height": 480,
+        "fx": 609.144775390625,
+        "fy": 609.7515258789062,
+        "cx": 416.44439697265625,
+        "cy": 224.06466674804688
+      },
+      "mount_status": "measured hand-eye calibration of 2026-12-17",
+      "measured_flange_from_delivered_optical": [
+        [
+          0.11034975091352058,
+          0.9422317968313493,
+          0.31626282347643875,
+          -0.06362085244538727
+        ],
+        [
+          -0.9938431981864048,
+          0.10142911168644503,
+          0.04458511770889176,
+          -0.02441668037266626
+        ],
+        [
+          0.009931258326124326,
+          -0.3192356125849133,
+          0.9476233396057718,
+          0.04116039227363215
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "held_out_max_position_error_mm": 10.615117542085185,
+      "held_out_max_rotation_error_deg": 2.847216279087232
+    },
+    "head": {
+      "usb_serial": "347423021287",
+      "raw_size": [
+        848,
+        480
+      ],
+      "output_size": [
+        768,
+        480
+      ],
+      "crop_left": 80,
+      "rotation_degrees": 0,
+      "raw_intrinsics": {
+        "format": "YUYV",
+        "fps": 15,
+        "width": 848,
+        "height": 480,
+        "fx": 603.674560546875,
+        "fy": 603.8758544921875,
+        "cx": 427.2655944824219,
+        "cy": 248.43524169921875,
+        "distortion": "distortion.inverse_brown_conrady",
+        "coeffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "delivered_intrinsics": {
+        "width": 768,
+        "height": 480,
+        "fx": 603.674560546875,
+        "fy": 603.8758544921875,
+        "cx": 347.2655944824219,
+        "cy": 248.43524169921875
+      },
+      "mount_status": "measured hand-eye calibration of 2026-12-17",
+      "measured_robot_base_from_rgb_optical": [
+        [
+          -0.0025472578473764163,
+          -0.9536425192438549,
+          0.3009309837283179,
+          0.08721803716754639
+        ],
+        [
+          -0.999840055322422,
+          0.0077560382476015155,
+          0.01611544735829426,
+          0.02982478389381349
+        ],
+        [
+          -0.017702408037190698,
+          -0.30084180121940485,
+          -0.9535097458278807,
+          0.6052332471765882
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "held_out_max_position_error_mm": 17.33261328739938,
+      "held_out_max_rotation_error_deg": 1.932588232947517,
+      "self_occlusion_near_clip_m": 0.05
+    }
+  }
+}

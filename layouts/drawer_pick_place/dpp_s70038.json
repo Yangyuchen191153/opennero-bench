@@ -1,0 +1,65 @@
+{
+ "name": "dpp_s70038",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.595,
+    0.174
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "tape_roll",
+   "xy": [
+    0.242,
+    -0.221
+   ],
+   "yaw_deg": -54.1,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "stapler",
+   "xy": [
+    0.269,
+    0.163
+   ],
+   "yaw_deg": -10.4,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70038,
+  "lighting": {
+   "scene_dome_intensity": 1072.817,
+   "demo_dome_intensity": 112.537,
+   "demo_key_intensity": 818.841,
+   "demo_key_rotate_xyz_deg": [
+    -28.916,
+    -17.131,
+    25.39
+   ],
+   "demo_key_color": [
+    0.865,
+    0.934,
+    0.994
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.867,
+    0.834,
+    0.861
+   ],
+   "table_roughness": 0.66,
+   "table_texture": "american_walnut_veneer",
+   "table_tile": 0.944
+  }
+ }
+}

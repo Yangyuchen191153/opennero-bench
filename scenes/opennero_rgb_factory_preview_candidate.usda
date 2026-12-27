@@ -1,0 +1,155 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    subLayers = [
+        @opennero_drive_tuning_360_12.usda@
+    ]
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                over "preview_head_UNVERIFIED" (
+                                    customData = {
+                                        string calibration_status = "factory focal length and nominal RGB translation; principal offset and hand-eye not yet applied"
+                                    }
+                                )
+                                {
+                                    float focalLength = 22.637798
+                                    float horizontalAperture = 24
+                                    float verticalAperture = 17.994001
+                                    double3 xformOp:translate = (0, 0.015, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "factory focal length and nominal RGB translation; principal offset and hand-eye not yet applied"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 22.842932
+                                                                            float horizontalAperture = 24
+                                                                            float verticalAperture = 17.98209
+                                                                            double3 xformOp:translate = (0, 0.015, 0)
+                                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        over "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "factory focal length and nominal RGB translation; principal offset and hand-eye not yet applied"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 22.664387
+                                                                            float horizontalAperture = 24
+                                                                            float verticalAperture = 18.016857
+                                                                            double3 xformOp:translate = (0, 0.015, 0)
+                                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

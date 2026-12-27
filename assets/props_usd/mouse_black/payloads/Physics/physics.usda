@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props_v5.py"
+    }
+    defaultPrim = "mouse_link"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "mouse_link" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "mouse_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.000035, 0.000069, 0.000088, 0, 0, 0]
+            point3f physics:centerOfMass = (0, 0, 0.016)
+            float3 physics:diagonalInertia = (0.000035, 0.000069, 0.000088)
+            float physics:mass = 0.095
+
+            over "cube_1" (
+                prepend apiSchemas = ["NewtonCollisionAPI"]
+            )
+            {
+            }
+
+        }
+    }
+}

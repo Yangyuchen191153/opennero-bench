@@ -1,0 +1,25 @@
+{
+  "name": "tidy2x_s2400_d1",
+  "storage": {
+    "cabinet": {"xy": [0.58, -0.12], "yaw_deg": 180.0, "feet_m": 0.025},
+    "rack": {"xy": [0.52, 0.24], "yaw_deg": 0.0}
+  },
+  "objects": [
+    {"asset": "battery_box", "target": "cabinet", "layer": "bottom", "xy": [0.274, 0.284], "handover": {"xy": [0.26, 0.02], "yaws": [15.0, 30.0, 45.0]}},
+    {"asset": "mug_pink", "target": "rack", "xy": [0.34, 0.14], "roll_xy": [0.34, 0.14]}
+  ],
+  "visual": {
+    "seed": 2400,
+    "lighting": {
+      "scene_dome_intensity": 996.058,
+      "demo_dome_intensity": 145.511,
+      "demo_key_intensity": 724.593,
+      "demo_key_rotate_xyz_deg": [-23.753, -31.853, 27.76],
+      "demo_key_color": [0.993, 0.935, 0.914]
+    },
+    "materials": {
+      "table_color": [0.63, 0.694, 0.631],
+      "table_roughness": 0.737
+    }
+  }
+}

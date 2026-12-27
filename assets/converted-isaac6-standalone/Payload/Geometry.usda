@@ -1,0 +1,1067 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "dual_nero"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "dual_nero"
+{
+    def Scope "Geometry"
+    {
+        def Xform "base_link"
+        {
+            def Xform "base_link_v2" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/base_link_v2>
+            )
+            {
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Mesh "base_link" (
+                prepend references = @./GeometryLibrary.usdc@</Geometry/base_link>
+            )
+            {
+                uniform token purpose = "guide"
+                quatf xformOp:orient = (-0.70710677, 0, 0, 0.70710677)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Xform "top_camera_stand_Link"
+            {
+                quatf xformOp:orient = (0.9631683, 0, -0.2688992, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.067, 0, 0.642)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Mesh "camera_stand_link" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/camera_stand_link>
+                )
+                {
+                    quatf xformOp:orient = (0.99939084, 0, -0.034899108, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-1.1641500263781523e-10, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Mesh "camera_stand_link_1" (
+                    displayName = "camera_stand_link"
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/camera_stand_link>
+                    uiHints = {
+                        string displayName = "camera_stand_link"
+                    }
+                )
+                {
+                    uniform token purpose = "guide"
+                    quatf xformOp:orient = (0.99939084, 0, -0.034899108, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-1.1641500263781523e-10, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "top_d435_camera_link"
+                {
+                    quatf xformOp:orient = (0.7073883, 0, 0.7068252, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-0.0124, 0, -0.04)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Xform "camera_bottom_screw_frame"
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Xform "camera_link"
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0.010600000000000002, 0.0175, 0.0125)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Xform "d435" (
+                                prepend references = @./GeometryLibrary.usdc@</Geometry/d435>
+                            )
+                            {
+                                quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0.0043, -0.0175, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Cube "box"
+                            {
+                                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                                uniform token purpose = "guide"
+                                double size = 1
+                                quatf xformOp:orient = (1, 0, 0, 0)
+                                float3 xformOp:scale = (0.02505, 0.09, 0.025)
+                                double3 xformOp:translate = (0, -0.0175, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+                        }
+                    }
+                }
+            }
+
+            def Xform "left_arm_base"
+            {
+                quatf xformOp:orient = (0.50039816, -0.49999985, -0.49999985, -0.49960184)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.002, 0.1, 0.59)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Mesh "arm_base_link" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_base_link>
+                )
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Mesh "arm_base_link_1" (
+                    displayName = "arm_base_link"
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_base_link_1>
+                    uiHints = {
+                        string displayName = "arm_base_link"
+                    }
+                )
+                {
+                    uniform token purpose = "guide"
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "left_link1"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.138)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Mesh "arm_link1" (
+                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link1>
+                    )
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Mesh "arm_link1_1" (
+                        displayName = "arm_link1"
+                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link1_1>
+                        uiHints = {
+                            string displayName = "arm_link1"
+                        }
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "left_link2"
+                    {
+                        quatf xformOp:orient = (1.8946853e-8, 1.8946853e-8, 0.70710677, -0.70710677)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Mesh "arm_link2" (
+                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link2>
+                        )
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Mesh "arm_link2_1" (
+                            displayName = "arm_link2"
+                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link2_1>
+                            uiHints = {
+                                string displayName = "arm_link2"
+                            }
+                        )
+                        {
+                            uniform token purpose = "guide"
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "left_link3"
+                        {
+                            quatf xformOp:orient = (-1.3792191e-8, 1.37921905e-8, -0.70710677, 0.70710677)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, -0.31, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Mesh "arm_link3" (
+                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link3>
+                            )
+                            {
+                                quatf xformOp:orient = (1, 0, 0, 0)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Mesh "arm_link3_1" (
+                                displayName = "arm_link3"
+                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link3_1>
+                                uiHints = {
+                                    string displayName = "arm_link3"
+                                }
+                            )
+                            {
+                                uniform token purpose = "guide"
+                                quatf xformOp:orient = (1, 0, 0, 0)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "left_link4"
+                            {
+                                quatf xformOp:orient = (-1.3792191e-8, 1.37921905e-8, -0.70710677, 0.70710677)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                def Mesh "arm_link4" (
+                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link4>
+                                )
+                                {
+                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, 0, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                }
+
+                                def Mesh "arm_link4_1" (
+                                    displayName = "arm_link4"
+                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link4_1>
+                                    uiHints = {
+                                        string displayName = "arm_link4"
+                                    }
+                                )
+                                {
+                                    uniform token purpose = "guide"
+                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, 0, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                }
+
+                                def Xform "left_link5"
+                                {
+                                    quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, -0.27001, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                    def Xform "arm_link5" (
+                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link5>
+                                    )
+                                    {
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Mesh "arm_link5_1" (
+                                        displayName = "arm_link5"
+                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link5_1>
+                                        uiHints = {
+                                            string displayName = "arm_link5"
+                                        }
+                                    )
+                                    {
+                                        uniform token purpose = "guide"
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Xform "left_link6"
+                                    {
+                                        quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                        def Mesh "arm_link6" (
+                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link6>
+                                        )
+                                        {
+                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Mesh "arm_link6_1" (
+                                            displayName = "arm_link6"
+                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link6_1>
+                                            uiHints = {
+                                                string displayName = "arm_link6"
+                                            }
+                                        )
+                                        {
+                                            uniform token purpose = "guide"
+                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Xform "left_link7"
+                                        {
+                                            quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, -0.0235, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                            def Mesh "arm_link7" (
+                                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link7>
+                                            )
+                                            {
+                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0, 0, 0)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                            }
+
+                                            def Mesh "arm_link7_1" (
+                                                displayName = "arm_link7"
+                                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link7_1>
+                                                uiHints = {
+                                                    string displayName = "arm_link7"
+                                                }
+                                            )
+                                            {
+                                                uniform token purpose = "guide"
+                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0, 0, 0)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                            }
+
+                                            def Xform "left_gripper_flange"
+                                            {
+                                                quatf xformOp:orient = (0.49999815, -0.5, 0.50000185, -0.5)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0.032, 0, -0.0235)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                def Mesh "arm_gripper_flange" (
+                                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_flange>
+                                                )
+                                                {
+                                                    quatf xformOp:orient = (0.7071068, 0, 0, -0.7071067)
+                                                    float3 xformOp:scale = (0.000999987, 0.000999987, 0.000999987)
+                                                    double3 xformOp:translate = (0, 0, 0)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                }
+
+                                                def Mesh "arm_gripper_flange_1" (
+                                                    displayName = "arm_gripper_flange"
+                                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_flange_1>
+                                                    uiHints = {
+                                                        string displayName = "arm_gripper_flange"
+                                                    }
+                                                )
+                                                {
+                                                    uniform token purpose = "guide"
+                                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                                    float3 xformOp:scale = (1, 1, 1)
+                                                    double3 xformOp:translate = (0, 0, 0)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                }
+
+                                                def Xform "left_gripper_base"
+                                                {
+                                                    quatf xformOp:orient = (6.123234e-17, 0, 0, 1)
+                                                    float3 xformOp:scale = (1, 1, 1)
+                                                    double3 xformOp:translate = (0, 0, 0.0055)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                    def Xform "arm_gripper_base" (
+                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_base>
+                                                    )
+                                                    {
+                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                    }
+
+                                                    def Mesh "arm_gripper_base_1" (
+                                                        displayName = "arm_gripper_base"
+                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_base_1>
+                                                        uiHints = {
+                                                            string displayName = "arm_gripper_base"
+                                                        }
+                                                    )
+                                                    {
+                                                        uniform token purpose = "guide"
+                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                    }
+
+                                                    def Xform "left_gripper_link1"
+                                                    {
+                                                        quatf xformOp:orient = (1.8946853e-8, 1.8946853e-8, 0.70710677, 0.70710677)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0.1358)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Xform "arm_gripper_link1" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link1>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "arm_gripper_link1_1" (
+                                                            displayName = "arm_gripper_link1"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link1_1>
+                                                            uiHints = {
+                                                                string displayName = "arm_gripper_link1"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+                                                    }
+
+                                                    def Xform "left_gripper_link2"
+                                                    {
+                                                        quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0.1358)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Xform "arm_gripper_link2" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link2>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "arm_gripper_link2_1" (
+                                                            displayName = "arm_gripper_link2"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link2_1>
+                                                            uiHints = {
+                                                                string displayName = "arm_gripper_link2"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+                                                    }
+
+                                                    def Xform "left_camera_stand_link"
+                                                    {
+                                                        quatf xformOp:orient = (0.0007963267, 0, 0, 0.9999997)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0.034, 0.001, 0.022)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Mesh "realsense_mid_stand" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/realsense_mid_stand>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (-0.0002814665, -0.70682514, 0.7073882, 0.0002816199)
+                                                            float3 xformOp:scale = (0.001, 0.001, 0.001)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "realsense_mid_stand_1" (
+                                                            displayName = "realsense_mid_stand"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/realsense_mid_stand>
+                                                            uiHints = {
+                                                                string displayName = "realsense_mid_stand"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (-3.0908627e-8, -3.0908627e-8, 0.70710677, 0.70710677)
+                                                            float3 xformOp:scale = (0.001, 0.001, 0.001)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Xform "left_d435_camera_link"
+                                                        {
+                                                            quatf xformOp:orient = (0.819648, 0, -0.57286745, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (-0.031, -0.028, 0.0018)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                            def Xform "left_camera_bottom_screw_frame"
+                                                            {
+                                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                                float3 xformOp:scale = (1, 1, 1)
+                                                                double3 xformOp:translate = (0, 0, 0)
+                                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                                def Xform "left_camera_link"
+                                                                {
+                                                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                                                    float3 xformOp:scale = (1, 1, 1)
+                                                                    double3 xformOp:translate = (0.010600000000000002, 0.0175, 0.0125)
+                                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                                    def Xform "d435" (
+                                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/d435>
+                                                                    )
+                                                                    {
+                                                                        quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                                                                        float3 xformOp:scale = (1, 1, 1)
+                                                                        double3 xformOp:translate = (0.0043, -0.0175, 0)
+                                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                                    }
+
+                                                                    def Cube "box"
+                                                                    {
+                                                                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                                                                        uniform token purpose = "guide"
+                                                                        double size = 1
+                                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                                        float3 xformOp:scale = (0.02505, 0.09, 0.025)
+                                                                        double3 xformOp:translate = (0, -0.0175, 0)
+                                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            def Xform "right_arm_base"
+            {
+                quatf xformOp:orient = (0.50039816, 0.49999985, -0.49999985, 0.49960184)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.002, -0.1, 0.59)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                def Mesh "arm_base_link" (
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_base_link>
+                )
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Mesh "arm_base_link_1" (
+                    displayName = "arm_base_link"
+                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_base_link_1>
+                    uiHints = {
+                        string displayName = "arm_base_link"
+                    }
+                )
+                {
+                    uniform token purpose = "guide"
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                }
+
+                def Xform "right_link1"
+                {
+                    quatf xformOp:orient = (1, 0, 0, 0)
+                    float3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (0, 0, 0.138)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    def Mesh "arm_link1" (
+                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link1>
+                    )
+                    {
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Mesh "arm_link1_1" (
+                        displayName = "arm_link1"
+                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link1_1>
+                        uiHints = {
+                            string displayName = "arm_link1"
+                        }
+                    )
+                    {
+                        uniform token purpose = "guide"
+                        quatf xformOp:orient = (1, 0, 0, 0)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                    }
+
+                    def Xform "right_link2"
+                    {
+                        quatf xformOp:orient = (1.8946853e-8, 1.8946853e-8, 0.70710677, -0.70710677)
+                        float3 xformOp:scale = (1, 1, 1)
+                        double3 xformOp:translate = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                        def Mesh "arm_link2" (
+                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link2>
+                        )
+                        {
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Mesh "arm_link2_1" (
+                            displayName = "arm_link2"
+                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link2_1>
+                            uiHints = {
+                                string displayName = "arm_link2"
+                            }
+                        )
+                        {
+                            uniform token purpose = "guide"
+                            quatf xformOp:orient = (1, 0, 0, 0)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+
+                        def Xform "right_link3"
+                        {
+                            quatf xformOp:orient = (-1.3792191e-8, 1.37921905e-8, -0.70710677, 0.70710677)
+                            float3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, -0.31, 0)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                            def Mesh "arm_link3" (
+                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link3>
+                            )
+                            {
+                                quatf xformOp:orient = (1, 0, 0, 0)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Mesh "arm_link3_1" (
+                                displayName = "arm_link3"
+                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link3_1>
+                                uiHints = {
+                                    string displayName = "arm_link3"
+                                }
+                            )
+                            {
+                                uniform token purpose = "guide"
+                                quatf xformOp:orient = (1, 0, 0, 0)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                            }
+
+                            def Xform "right_link4"
+                            {
+                                quatf xformOp:orient = (-1.3792191e-8, 1.37921905e-8, -0.70710677, 0.70710677)
+                                float3 xformOp:scale = (1, 1, 1)
+                                double3 xformOp:translate = (0, 0, 0)
+                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                def Mesh "arm_link4" (
+                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link4>
+                                )
+                                {
+                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, 0, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                }
+
+                                def Mesh "arm_link4_1" (
+                                    displayName = "arm_link4"
+                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link4_1>
+                                    uiHints = {
+                                        string displayName = "arm_link4"
+                                    }
+                                )
+                                {
+                                    uniform token purpose = "guide"
+                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, 0, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                }
+
+                                def Xform "right_link5"
+                                {
+                                    quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                                    float3 xformOp:scale = (1, 1, 1)
+                                    double3 xformOp:translate = (0, -0.27001, 0)
+                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                    def Xform "arm_link5" (
+                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link5>
+                                    )
+                                    {
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Mesh "arm_link5_1" (
+                                        displayName = "arm_link5"
+                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link5_1>
+                                        uiHints = {
+                                            string displayName = "arm_link5"
+                                        }
+                                    )
+                                    {
+                                        uniform token purpose = "guide"
+                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                    }
+
+                                    def Xform "right_link6"
+                                    {
+                                        quatf xformOp:orient = (-0.5, -0.5, 0.5, -0.5)
+                                        float3 xformOp:scale = (1, 1, 1)
+                                        double3 xformOp:translate = (0, 0, 0)
+                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                        def Mesh "arm_link6" (
+                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link6>
+                                        )
+                                        {
+                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Mesh "arm_link6_1" (
+                                            displayName = "arm_link6"
+                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link6_1>
+                                            uiHints = {
+                                                string displayName = "arm_link6"
+                                            }
+                                        )
+                                        {
+                                            uniform token purpose = "guide"
+                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, 0, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                        }
+
+                                        def Xform "right_link7"
+                                        {
+                                            quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                            float3 xformOp:scale = (1, 1, 1)
+                                            double3 xformOp:translate = (0, -0.0235, 0)
+                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                            def Mesh "arm_link7" (
+                                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link7>
+                                            )
+                                            {
+                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0, 0, 0)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                            }
+
+                                            def Mesh "arm_link7_1" (
+                                                displayName = "arm_link7"
+                                                prepend references = @./GeometryLibrary.usdc@</Geometry/arm_link7_1>
+                                                uiHints = {
+                                                    string displayName = "arm_link7"
+                                                }
+                                            )
+                                            {
+                                                uniform token purpose = "guide"
+                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0, 0, 0)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                            }
+
+                                            def Xform "right_gripper_flange"
+                                            {
+                                                quatf xformOp:orient = (0.49999815, -0.5, 0.50000185, -0.5)
+                                                float3 xformOp:scale = (1, 1, 1)
+                                                double3 xformOp:translate = (0.032, 0, -0.0235)
+                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                def Mesh "arm_gripper_flange" (
+                                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_flange>
+                                                )
+                                                {
+                                                    quatf xformOp:orient = (0.7071068, 0, 0, -0.7071067)
+                                                    float3 xformOp:scale = (0.000999987, 0.000999987, 0.000999987)
+                                                    double3 xformOp:translate = (0, 0, 0)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                }
+
+                                                def Mesh "arm_gripper_flange_1" (
+                                                    displayName = "arm_gripper_flange"
+                                                    prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_flange_1>
+                                                    uiHints = {
+                                                        string displayName = "arm_gripper_flange"
+                                                    }
+                                                )
+                                                {
+                                                    uniform token purpose = "guide"
+                                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                                    float3 xformOp:scale = (1, 1, 1)
+                                                    double3 xformOp:translate = (0, 0, 0)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                }
+
+                                                def Xform "right_gripper_base"
+                                                {
+                                                    quatf xformOp:orient = (6.123234e-17, 0, 0, 1)
+                                                    float3 xformOp:scale = (1, 1, 1)
+                                                    double3 xformOp:translate = (0, 0, 0.0055)
+                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                    def Xform "arm_gripper_base" (
+                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_base>
+                                                    )
+                                                    {
+                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                    }
+
+                                                    def Mesh "arm_gripper_base_1" (
+                                                        displayName = "arm_gripper_base"
+                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_base_1>
+                                                        uiHints = {
+                                                            string displayName = "arm_gripper_base"
+                                                        }
+                                                    )
+                                                    {
+                                                        uniform token purpose = "guide"
+                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                    }
+
+                                                    def Xform "right_gripper_link1"
+                                                    {
+                                                        quatf xformOp:orient = (1.8946853e-8, 1.8946853e-8, 0.70710677, 0.70710677)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0.1358)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Xform "arm_gripper_link1" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link1>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "arm_gripper_link1_1" (
+                                                            displayName = "arm_gripper_link1"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link1_1>
+                                                            uiHints = {
+                                                                string displayName = "arm_gripper_link1"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+                                                    }
+
+                                                    def Xform "right_gripper_link2"
+                                                    {
+                                                        quatf xformOp:orient = (0.70710677, 0.70710677, 0, 0)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0, 0, 0.1358)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Xform "arm_gripper_link2" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link2>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "arm_gripper_link2_1" (
+                                                            displayName = "arm_gripper_link2"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/arm_gripper_link2_1>
+                                                            uiHints = {
+                                                                string displayName = "arm_gripper_link2"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (1, 0, 0, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+                                                    }
+
+                                                    def Xform "right_camera_stand_link"
+                                                    {
+                                                        quatf xformOp:orient = (0.0007963267, 0, 0, 0.9999997)
+                                                        float3 xformOp:scale = (1, 1, 1)
+                                                        double3 xformOp:translate = (0.034, 0.001, 0.022)
+                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                        def Mesh "realsense_mid_stand" (
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/realsense_mid_stand>
+                                                        )
+                                                        {
+                                                            quatf xformOp:orient = (-0.0002814665, -0.70682514, 0.7073882, 0.0002816199)
+                                                            float3 xformOp:scale = (0.001, 0.001, 0.001)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Mesh "realsense_mid_stand_1" (
+                                                            displayName = "realsense_mid_stand"
+                                                            prepend references = @./GeometryLibrary.usdc@</Geometry/realsense_mid_stand>
+                                                            uiHints = {
+                                                                string displayName = "realsense_mid_stand"
+                                                            }
+                                                        )
+                                                        {
+                                                            uniform token purpose = "guide"
+                                                            quatf xformOp:orient = (-3.0908627e-8, -3.0908627e-8, 0.70710677, 0.70710677)
+                                                            float3 xformOp:scale = (0.001, 0.001, 0.001)
+                                                            double3 xformOp:translate = (0, 0, 0)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                        }
+
+                                                        def Xform "right_d435_camera_link"
+                                                        {
+                                                            quatf xformOp:orient = (0.819648, 0, -0.57286745, 0)
+                                                            float3 xformOp:scale = (1, 1, 1)
+                                                            double3 xformOp:translate = (-0.031, -0.028, 0.0018)
+                                                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                            def Xform "right_camera_bottom_screw_frame"
+                                                            {
+                                                                quatf xformOp:orient = (1, 0, 0, 0)
+                                                                float3 xformOp:scale = (1, 1, 1)
+                                                                double3 xformOp:translate = (0, 0, 0)
+                                                                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                                def Xform "right_camera_link"
+                                                                {
+                                                                    quatf xformOp:orient = (1, 0, 0, 0)
+                                                                    float3 xformOp:scale = (1, 1, 1)
+                                                                    double3 xformOp:translate = (0.010600000000000002, 0.0175, 0.0125)
+                                                                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                                                                    def Xform "d435" (
+                                                                        prepend references = @./GeometryLibrary.usdc@</Geometry/d435>
+                                                                    )
+                                                                    {
+                                                                        quatf xformOp:orient = (0.5, 0.5, 0.5, 0.5)
+                                                                        float3 xformOp:scale = (1, 1, 1)
+                                                                        double3 xformOp:translate = (0.0043, -0.0175, 0)
+                                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                                    }
+
+                                                                    def Cube "box"
+                                                                    {
+                                                                        float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                                                                        uniform token purpose = "guide"
+                                                                        double size = 1
+                                                                        quatf xformOp:orient = (1, 0, 0, 0)
+                                                                        float3 xformOp:scale = (0.02505, 0.09, 0.025)
+                                                                        double3 xformOp:translate = (0, -0.0175, 0)
+                                                                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

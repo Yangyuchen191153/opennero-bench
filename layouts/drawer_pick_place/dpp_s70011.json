@@ -1,0 +1,75 @@
+{
+ "name": "dpp_s70011",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.596,
+    -0.181
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "lipstick",
+   "xy": [
+    0.294,
+    0.082
+   ],
+   "yaw_deg": -9.8,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "tissue_pack",
+   "xy": [
+    0.267,
+    -0.156
+   ],
+   "yaw_deg": -11.7,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "medicine_bottle_amber",
+   "xy": [
+    0.248,
+    -0.316
+   ],
+   "yaw_deg": -64.2,
+   "target": "cabinet",
+   "layer": "bottom"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70011,
+  "lighting": {
+   "scene_dome_intensity": 1065.355,
+   "demo_dome_intensity": 199.969,
+   "demo_key_intensity": 758.626,
+   "demo_key_rotate_xyz_deg": [
+    -43.32,
+    -19.014,
+    9.636
+   ],
+   "demo_key_color": [
+    0.987,
+    0.967,
+    0.869
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.752,
+    0.83,
+    0.742
+   ],
+   "table_roughness": 0.781,
+   "table_texture": "oak_veneer_01",
+   "table_tile": 0.958
+  }
+ }
+}

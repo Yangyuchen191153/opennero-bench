@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props_v3.py"
+    }
+    defaultPrim = "lip_balm_link"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "lip_balm_link" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+)
+{
+    bool newton:selfCollisionEnabled = 0
+
+    over "Geometry"
+    {
+        over "lip_balm_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI", "NewtonMassAPI"]
+        )
+        {
+            double[] newton:inertia = [0.000002, 0.000011, 0.000011, 0, 0, 0]
+            point3f physics:centerOfMass = (0, 0, 0.0105)
+            float3 physics:diagonalInertia = (0.000002, 0.000011, 0.000011)
+            float physics:mass = 0.02
+
+            over "cube" (
+                prepend apiSchemas = ["NewtonCollisionAPI"]
+            )
+            {
+            }
+
+        }
+    }
+}

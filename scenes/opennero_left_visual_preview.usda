@@ -1,0 +1,74 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 0
+    framesPerSecond = 24
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @opennero_calibrated.usda@
+    ]
+    timeCodesPerSecond = 24
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED"
+                                                                        {
+                                                                            matrix4d xformOp:transform:visual_candidate = ( (-0.007802710835025521, -0.9924567177030647, -0.12234697049656096, 0), (0.07769643143303011, -0.12258252043687697, 0.9894123459033216, 0), (-0.9969465292813837, -0.001785824572537384, 0.07806682127766479, 0), (0.002466526970928671, 0.033646691713753285, 0.015113549469030998, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:visual_candidate"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

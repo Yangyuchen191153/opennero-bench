@@ -1,0 +1,136 @@
+{
+ "name": "tidy6x_s6019",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.64,
+    0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.025
+  }
+ },
+ "objects": [
+  {
+   "asset": "iodine_bottle",
+   "xy": [
+    0.292,
+    0.127
+   ],
+   "yaw_deg": 15.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "glue_stick",
+   "xy": [
+    0.312,
+    0.372
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "battery_box",
+   "xy": [
+    0.243,
+    0.256
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "usb_drive",
+   "layer": "top",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 1.0243
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 0.937
+  },
+  {
+   "asset": "stapler",
+   "layer": "bottom",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 0.8517
+  }
+ ],
+ "categories": {
+  "iodine_bottle": "medicine",
+  "glue_stick": "stationery",
+  "battery_box": "electronics",
+  "usb_drive": "electronics",
+  "lipstick": "medicine",
+  "stapler": "stationery"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "medicine",
+  "bottom": "stationery"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "battery_box"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "iodine_bottle"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "glue_stick"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6019,
+  "lighting": {
+   "scene_dome_intensity": 1010.916,
+   "demo_dome_intensity": 110.172,
+   "demo_key_intensity": 671.584,
+   "demo_key_rotate_xyz_deg": [
+    -24.174,
+    -20.081,
+    16.462
+   ],
+   "demo_key_color": [
+    0.919,
+    0.932,
+    0.962
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.666,
+    0.6,
+    0.636
+   ],
+   "table_roughness": 0.808,
+   "table_texture": "oak_veneer_01",
+   "table_tile": 0.637
+  }
+ }
+}

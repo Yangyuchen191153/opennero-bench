@@ -1,0 +1,148 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @opennero_mount20_candidate_v2.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        over "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "hand-eye candidate applied to simulation; physical mounting remains independently unverified"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            matrix4d xformOp:transform:hand_eye = ( (0.012924958340869278, -0.9997193371509504, 0.019854278590553272, 0), (0.01676864924099299, 0.020069854353697587, 0.9996579481747011, 0), (-0.9997758538065016, -0.012587607901659503, 0.01702334493555125, 0), (-0.0004866501733740772, 0.03313405786875835, 0.003172888497781287, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:hand_eye"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                over "preview_head_UNVERIFIED" (
+                                    customData = {
+                                        string calibration_status = "hand-eye candidate applied to simulation; physical mounting remains independently unverified"
+                                    }
+                                )
+                                {
+                                    matrix4d xformOp:transform:hand_eye = ( (0.002407764404130882, -0.9995196211365103, 0.03089869954708813, 0), (0.18223162653355193, 0.030819967925672875, 0.9827724883552635, 0), (-0.9832526821532247, 0.0032644356614164594, 0.18221829353361374, 0), (-0.012810529053392972, 0.00897372905909772, -0.030374474509996086, 1) )
+                                    uniform token[] xformOpOrder = ["xformOp:transform:hand_eye"]
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "hand-eye candidate applied to simulation; physical mounting remains independently unverified"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            matrix4d xformOp:transform:hand_eye = ( (-0.007802710835025521, -0.9924567177030647, -0.12234697049656096, 0), (-0.021704212932469383, -0.12215378739023074, 0.9922738429320828, 0), (-0.9997339870408559, 0.010397870564858185, -0.020587361246876774, 0), (0.002466526970928671, 0.033646691713753285, 0.015113549469030998, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:hand_eye"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

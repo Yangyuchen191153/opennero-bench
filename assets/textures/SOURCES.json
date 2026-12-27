@@ -1,0 +1,192 @@
+[
+ {
+  "asset": "american_walnut_veneer",
+  "title": "American Walnut Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/american_walnut_veneer",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_diff_1k.jpg",
+    "path": "assets/textures/american_walnut_veneer_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_rough_1k.jpg",
+    "path": "assets/textures/american_walnut_veneer_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "black_walnut_veneer_01",
+  "title": "Black Walnut Veneer 01",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/black_walnut_veneer_01",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_01/black_walnut_veneer_01_diff_1k.jpg",
+    "path": "assets/textures/black_walnut_veneer_01_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/black_walnut_veneer_01/black_walnut_veneer_01_rough_1k.jpg",
+    "path": "assets/textures/black_walnut_veneer_01_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "oak_veneer_01",
+  "title": "Oak Veneer 01",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/oak_veneer_01",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_diff_1k.jpg",
+    "path": "assets/textures/oak_veneer_01_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_01/oak_veneer_01_rough_1k.jpg",
+    "path": "assets/textures/oak_veneer_01_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "oak_veneer_04",
+  "title": "Oak Veneer 04",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/oak_veneer_04",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_04/oak_veneer_04_diff_1k.jpg",
+    "path": "assets/textures/oak_veneer_04_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_veneer_04/oak_veneer_04_rough_1k.jpg",
+    "path": "assets/textures/oak_veneer_04_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "ash_veneer",
+  "title": "Ash Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/ash_veneer",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_diff_1k.jpg",
+    "path": "assets/textures/ash_veneer_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_rough_1k.jpg",
+    "path": "assets/textures/ash_veneer_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "cherry_veneer",
+  "title": "Cherry Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/cherry_veneer",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cherry_veneer/cherry_veneer_diff_1k.jpg",
+    "path": "assets/textures/cherry_veneer_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cherry_veneer/cherry_veneer_rough_1k.jpg",
+    "path": "assets/textures/cherry_veneer_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "grey_oak_veneer_01",
+  "title": "Grey Oak Veneer 01",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/grey_oak_veneer_01",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_oak_veneer_01/grey_oak_veneer_01_diff_1k.jpg",
+    "path": "assets/textures/grey_oak_veneer_01_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_oak_veneer_01/grey_oak_veneer_01_rough_1k.jpg",
+    "path": "assets/textures/grey_oak_veneer_01_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "natural_walnut_veneer",
+  "title": "Natural Walnut Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/natural_walnut_veneer",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/natural_walnut_veneer/natural_walnut_veneer_diff_1k.jpg",
+    "path": "assets/textures/natural_walnut_veneer_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/natural_walnut_veneer/natural_walnut_veneer_rough_1k.jpg",
+    "path": "assets/textures/natural_walnut_veneer_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "mocha_oak_veneer",
+  "title": "Mocha Oak Veneer",
+  "authors": [
+   "Jenelle van Heerden"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/mocha_oak_veneer",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mocha_oak_veneer/mocha_oak_veneer_diff_1k.jpg",
+    "path": "assets/textures/mocha_oak_veneer_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/mocha_oak_veneer/mocha_oak_veneer_rough_1k.jpg",
+    "path": "assets/textures/mocha_oak_veneer_rough_1k.jpg"
+   }
+  }
+ },
+ {
+  "asset": "hinoki_planks",
+  "title": "Hinoki Planks",
+  "authors": [
+   "Charlotte Baglioni"
+  ],
+  "license": "CC0",
+  "page": "https://polyhaven.com/a/hinoki_planks",
+  "files": {
+   "diff": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hinoki_planks/hinoki_planks_diff_1k.jpg",
+    "path": "assets/textures/hinoki_planks_diff_1k.jpg"
+   },
+   "rough": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/hinoki_planks/hinoki_planks_rough_1k.jpg",
+    "path": "assets/textures/hinoki_planks_rough_1k.jpg"
+   }
+  }
+ }
+]

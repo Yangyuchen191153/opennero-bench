@@ -1,0 +1,169 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    framesPerSecond = 60
+    metersPerUnit = 1
+    subLayers = [
+        @opennero_head_visual_preview.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                over "preview_head_UNVERIFIED" (
+                                    customData = {
+                                        string calibration_status = "recovered head calibration with existing visual overlay; no reported remount"
+                                        string capture_postprocess = "crop_left=80; output=768x480; rotation=0"
+                                        string capture_raw_size = "848x480"
+                                    }
+                                )
+                                {
+                                    float focalLength = 10.867925
+                                    float horizontalAperture = 24
+                                    float horizontalApertureOffset = -0.092422485
+                                    float verticalAperture = 13.580378
+                                    float verticalApertureOffset = 0.23865367
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "symmetric mounting approximation; new hand-eye not measured"
+                                                                                string capture_postprocess = "crop_left=208; output=640x480; rotation=180"
+                                                                                string capture_raw_size = "848x480"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 17.239946
+                                                                            float horizontalAperture = 24
+                                                                            float horizontalApertureOffset = -0.18553594
+                                                                            float verticalAperture = 13.571387
+                                                                            float verticalApertureOffset = 0.42227748
+                                                                            matrix4d xformOp:transform:post_inversion_symmetry_candidate = ( (-0.01817197088957352, 0.9925035158089205, -0.12085756319288918, 0), (-0.07641926202796669, -0.12190266627583878, -0.9895957944261592, 0), (-0.9969101643904974, -0.008747060179057378, 0.07806159794120704, 0), (0.0029647258101927736, -0.06172220434236891, 0.015041989783385348, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:post_inversion_symmetry_candidate"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        over "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "symmetric mounting approximation; new hand-eye not measured"
+                                                                                string capture_postprocess = "crop_left=208; output=640x480; rotation=180"
+                                                                                string capture_raw_size = "848x480"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 17.105198
+                                                                            float horizontalAperture = 24
+                                                                            float horizontalApertureOffset = -0.084224194
+                                                                            float verticalAperture = 13.597629
+                                                                            float verticalApertureOffset = 0.2478034
+                                                                            matrix4d xformOp:transform:post_inversion_symmetry_candidate = ( (0.002479805311138004, 0.9997688893855303, 0.021354586918111103, 0), (-0.016985251160772943, 0.021393682581807943, -0.9996268361686744, 0), (-0.9998526650505185, 0.002116166915249066, 0.017034377856631512, 0), (0.0000062604751561654015, -0.06122253371637598, 0.0031020883909156916, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:post_inversion_symmetry_candidate"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

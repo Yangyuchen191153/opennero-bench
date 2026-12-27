@@ -1,0 +1,178 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 36000
+    framesPerSecond = 60
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @opennero_workstation.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                def Camera "preview_head_UNVERIFIED" (
+                                    customData = {
+                                        string calibration_status = "UNVERIFIED: frame and intrinsics are provisional"
+                                    }
+                                )
+                                {
+                                    float2 clippingRange = (0.01, 10)
+                                    float focalLength = 17.3
+                                    float horizontalAperture = 24
+                                    float verticalAperture = 18
+                                    quatf xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                                    uniform token[] xformOpOrder = ["xformOp:orient"]
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        def Camera "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "UNVERIFIED: frame and intrinsics are provisional"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float2 clippingRange = (0.01, 10)
+                                                                            float focalLength = 17.3
+                                                                            float horizontalAperture = 24
+                                                                            float verticalAperture = 18
+                                                                            quatf xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                                                                            uniform token[] xformOpOrder = ["xformOp:orient"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        def Camera "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "UNVERIFIED: frame and intrinsics are provisional"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float2 clippingRange = (0.01, 10)
+                                                                            float focalLength = 17.3
+                                                                            float horizontalAperture = 24
+                                                                            float verticalAperture = 18
+                                                                            quatf xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                                                                            uniform token[] xformOpOrder = ["xformOp:orient"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    def Cube "Preview_Block_UNVERIFIED" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        customData = {
+            string calibration_status = "UNVERIFIED generic block, 50 mm and 50 g"
+        }
+    )
+    {
+        float physics:mass = 0.05
+        color3f[] primvars:displayColor = [(0.25, 0.48, 0.75)]
+        double size = 0.05
+        double3 xformOp:translate = (0.4, 0, 0.825)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

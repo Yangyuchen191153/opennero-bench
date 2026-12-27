@@ -1,0 +1,75 @@
+{
+ "name": "dpp_s70022",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.6,
+    -0.116
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "usb_drive",
+   "xy": [
+    0.315,
+    0.153
+   ],
+   "yaw_deg": -18.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "glue_stick",
+   "xy": [
+    0.269,
+    -0.244
+   ],
+   "yaw_deg": -25.3,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "tape_roll",
+   "xy": [
+    0.235,
+    0.002
+   ],
+   "yaw_deg": 5.0,
+   "target": "cabinet",
+   "layer": "mid"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70022,
+  "lighting": {
+   "scene_dome_intensity": 777.205,
+   "demo_dome_intensity": 216.151,
+   "demo_key_intensity": 751.961,
+   "demo_key_rotate_xyz_deg": [
+    -35.111,
+    -22.724,
+    16.969
+   ],
+   "demo_key_color": [
+    0.982,
+    0.946,
+    0.861
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.6,
+    0.627,
+    0.6
+   ],
+   "table_roughness": 0.808,
+   "table_texture": "cherry_veneer",
+   "table_tile": 0.704
+  }
+ }
+}

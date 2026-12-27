@@ -1,0 +1,109 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props.py"
+    }
+    defaultPrim = "Materials"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+def Scope "Materials"
+{
+    def Material "shell"
+    {
+        color3f inputs:diffuseColor = (0.045, 0.045, 0.05)
+        float inputs:metallic = 0
+        float inputs:opacity = 1
+        float inputs:roughness = 0.4
+        token inputs:wrapMode = "repeat"
+        token outputs:displacement (
+            displayGroup = "Outputs"
+        )
+        token outputs:surface (
+            displayGroup = "Outputs"
+        )
+        prepend token outputs:surface.connect = </Materials/shell/PreviewSurface.outputs:surface>
+        token outputs:volume (
+            displayGroup = "Outputs"
+        )
+
+        def Shader "PreviewSurface" (
+            apiSchemas = ["NodeDefAPI"]
+        )
+        {
+            token info:id = "UsdPreviewSurface"
+            prepend color3f inputs:diffuseColor.connect = </Materials/shell.inputs:diffuseColor>
+            prepend float inputs:metallic.connect = </Materials/shell.inputs:metallic>
+            prepend float inputs:opacity.connect = </Materials/shell.inputs:opacity>
+            prepend float inputs:roughness.connect = </Materials/shell.inputs:roughness>
+            token outputs:surface
+        }
+    }
+
+    def Material "seam"
+    {
+        color3f inputs:diffuseColor = (0.12, 0.12, 0.13)
+        float inputs:metallic = 0
+        float inputs:opacity = 1
+        float inputs:roughness = 0.45
+        token inputs:wrapMode = "repeat"
+        token outputs:displacement (
+            displayGroup = "Outputs"
+        )
+        token outputs:surface (
+            displayGroup = "Outputs"
+        )
+        prepend token outputs:surface.connect = </Materials/seam/PreviewSurface.outputs:surface>
+        token outputs:volume (
+            displayGroup = "Outputs"
+        )
+
+        def Shader "PreviewSurface" (
+            apiSchemas = ["NodeDefAPI"]
+        )
+        {
+            token info:id = "UsdPreviewSurface"
+            prepend color3f inputs:diffuseColor.connect = </Materials/seam.inputs:diffuseColor>
+            prepend float inputs:metallic.connect = </Materials/seam.inputs:metallic>
+            prepend float inputs:opacity.connect = </Materials/seam.inputs:opacity>
+            prepend float inputs:roughness.connect = </Materials/seam.inputs:roughness>
+            token outputs:surface
+        }
+    }
+
+    def Material "led"
+    {
+        color3f inputs:diffuseColor = (0.25, 0.85, 0.4)
+        float inputs:metallic = 0
+        float inputs:opacity = 1
+        float inputs:roughness = 0.4
+        token inputs:wrapMode = "repeat"
+        token outputs:displacement (
+            displayGroup = "Outputs"
+        )
+        token outputs:surface (
+            displayGroup = "Outputs"
+        )
+        prepend token outputs:surface.connect = </Materials/led/PreviewSurface.outputs:surface>
+        token outputs:volume (
+            displayGroup = "Outputs"
+        )
+
+        def Shader "PreviewSurface" (
+            apiSchemas = ["NodeDefAPI"]
+        )
+        {
+            token info:id = "UsdPreviewSurface"
+            prepend color3f inputs:diffuseColor.connect = </Materials/led.inputs:diffuseColor>
+            prepend float inputs:metallic.connect = </Materials/led.inputs:metallic>
+            prepend float inputs:opacity.connect = </Materials/led.inputs:opacity>
+            prepend float inputs:roughness.connect = </Materials/led.inputs:roughness>
+            token outputs:surface
+        }
+    }
+
+}

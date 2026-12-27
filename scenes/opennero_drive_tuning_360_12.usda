@@ -1,0 +1,163 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 36000
+    framesPerSecond = 60
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @opennero_pick_place_draft_v2.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Physics"
+        {
+            over "left_joint1" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint2" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint3" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint4" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint5" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint6" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "left_joint7" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint1" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint2" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint3" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint4" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint5" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint6" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+
+            over "right_joint7" (
+                customData = {
+                    string drive_tuning_status = "UNVALIDATED synthetic simulation-only drive; not physical calibration"
+                }
+            )
+            {
+                float drive:angular:physics:damping = 0.20943952
+                float drive:angular:physics:stiffness = 6.2831855
+            }
+        }
+    }
+}
+

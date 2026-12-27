@@ -1,0 +1,63 @@
+{
+ "name": "dpp_s70010",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.588,
+    -0.125
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "battery_box",
+   "xy": [
+    0.307,
+    0.284
+   ],
+   "yaw_deg": -42.9,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "usb_drive",
+   "xy": [
+    0.232,
+    0.012
+   ],
+   "yaw_deg": -3.1,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 70010,
+  "lighting": {
+   "scene_dome_intensity": 1004.962,
+   "demo_dome_intensity": 105.216,
+   "demo_key_intensity": 767.038,
+   "demo_key_rotate_xyz_deg": [
+    -43.813,
+    -28.51,
+    24.776
+   ],
+   "demo_key_color": [
+    0.878,
+    0.944,
+    0.952
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.762,
+    0.79,
+    0.739
+   ],
+   "table_roughness": 0.422
+  }
+ }
+}

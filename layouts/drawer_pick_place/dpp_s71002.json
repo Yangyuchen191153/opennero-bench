@@ -1,0 +1,65 @@
+{
+ "name": "dpp_s71002",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.627,
+    -0.127
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "battery_box",
+   "xy": [
+    0.256,
+    -0.282
+   ],
+   "yaw_deg": 32.7,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "computer_mouse",
+   "xy": [
+    0.309,
+    -0.097
+   ],
+   "yaw_deg": -58.0,
+   "target": "cabinet",
+   "layer": "mid"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 71002,
+  "lighting": {
+   "scene_dome_intensity": 963.134,
+   "demo_dome_intensity": 158.977,
+   "demo_key_intensity": 863.812,
+   "demo_key_rotate_xyz_deg": [
+    -34.4,
+    -14.101,
+    10.117
+   ],
+   "demo_key_color": [
+    0.874,
+    0.927,
+    0.965
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.915,
+    0.94,
+    0.905
+   ],
+   "table_roughness": 0.785,
+   "table_texture": "grey_oak_veneer_01",
+   "table_tile": 0.8
+  }
+ }
+}

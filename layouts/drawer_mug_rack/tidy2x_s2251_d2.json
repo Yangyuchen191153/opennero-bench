@@ -1,0 +1,26 @@
+{
+  "name": "tidy2x_s2251_d2",
+  "storage": {
+    "cabinet": {"xy": [0.58, -0.12], "yaw_deg": 180.0, "feet_m": 0.025},
+    "rack": {"xy": [0.52, 0.28], "yaw_deg": 0.0}
+  },
+  "objects": [
+    {"asset": "mug_blue", "target": "rack", "xy": [0.351, 0.18], "roll_xy": [0.351, 0.18]},
+    {"asset": "computer_mouse", "target": "cabinet", "layer": "mid", "xy": [0.252, -0.2]},
+    {"asset": "battery_box", "target": "cabinet", "layer": "bottom", "xy": [0.255, -0.04]}
+  ],
+  "visual": {
+    "seed": 2251,
+    "lighting": {
+      "scene_dome_intensity": 930.726,
+      "demo_dome_intensity": 128.478,
+      "demo_key_intensity": 512.711,
+      "demo_key_rotate_xyz_deg": [-30.536, -16.237, 30.054],
+      "demo_key_color": [0.878, 0.949, 0.97]
+    },
+    "materials": {
+      "table_color": [0.89, 0.826, 0.825],
+      "table_roughness": 0.624
+    }
+  }
+}

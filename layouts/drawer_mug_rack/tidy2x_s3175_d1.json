@@ -1,0 +1,25 @@
+{
+  "name": "tidy2x_s3175_d1",
+  "storage": {
+    "cabinet": {"xy": [0.56, -0.12], "yaw_deg": 180.0, "feet_m": 0.025},
+    "rack": {"xy": [0.4, 0.28], "yaw_deg": 0.0}
+  },
+  "objects": [
+    {"asset": "earbuds_case", "target": "cabinet", "layer": "mid", "xy": [0.244, -0.2]},
+    {"asset": "mug_cream", "target": "rack", "xy": [0.338, 0.18], "roll_xy": [0.338, 0.18]}
+  ],
+  "visual": {
+    "seed": 3175,
+    "lighting": {
+      "scene_dome_intensity": 748.572,
+      "demo_dome_intensity": 101.268,
+      "demo_key_intensity": 853.171,
+      "demo_key_rotate_xyz_deg": [-35.934, -22.043, 23.9],
+      "demo_key_color": [0.867, 0.961, 0.995]
+    },
+    "materials": {
+      "table_color": [0.903, 0.888, 0.931],
+      "table_roughness": 0.818
+    }
+  }
+}

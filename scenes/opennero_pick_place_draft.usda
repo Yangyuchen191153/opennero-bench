@@ -1,0 +1,128 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 36000
+    framesPerSecond = 60
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @opennero_camera_preview_unverified.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Preview_Block_UNVERIFIED" (
+        customData = {
+            string task_role = "pick_object_draft"
+        }
+    )
+    {
+        double3 xformOp:translate = (0.34, -0.16, 0.825)
+    }
+
+    def Cube "TargetPad_DRAFT" (
+        customData = {
+            string task_role = "visual_target_noncolliding"
+        }
+    )
+    {
+        color3f[] primvars:displayColor = [(0.3, 0.75, 0.4)]
+        double size = 1
+        float3 xformOp:scale = (0.12, 0.12, 0.002)
+        double3 xformOp:translate = (0.52, -0.16, 0.801)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "arm_gripper_flange_1" (
+                                                        prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+                                                        customData = {
+                                                            string collision_filter_status = "PROVISIONAL: internal flange/link5/link6 overlap; physical calibration required"
+                                                        }
+                                                    )
+                                                    {
+                                                        prepend rel physics:filteredPairs = [
+                                                            </World/Robot/Geometry/base_link/left_arm_base/left_link1/left_link2/left_link3/left_link4/left_link5/arm_link5_1>,
+                                                            </World/Robot/Geometry/base_link/left_arm_base/left_link1/left_link2/left_link3/left_link4/left_link5/left_link6/arm_link6_1>,
+                                                        ]
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "arm_gripper_flange_1" (
+                                                        prepend apiSchemas = ["PhysicsFilteredPairsAPI"]
+                                                        customData = {
+                                                            string collision_filter_status = "PROVISIONAL: internal flange/link5/link6 overlap; physical calibration required"
+                                                        }
+                                                    )
+                                                    {
+                                                        prepend rel physics:filteredPairs = [
+                                                            </World/Robot/Geometry/base_link/right_arm_base/right_link1/right_link2/right_link3/right_link4/right_link5/arm_link5_1>,
+                                                            </World/Robot/Geometry/base_link/right_arm_base/right_link1/right_link2/right_link3/right_link4/right_link5/right_link6/arm_link6_1>,
+                                                        ]
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,1210 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "dual_nero"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "dual_nero"
+{
+    def Scope "Materials"
+    {
+        def Material "tn__008_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__008_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__004_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__004_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__006_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__006_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__007_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__007_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__005_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__005_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__002_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__002_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__003_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__003_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "tn__001_y4hfh3Zjx0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__001_y4hfh3Zjx0>
+        )
+        {
+        }
+
+        def Material "material_1" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_1>
+        )
+        {
+        }
+
+        def Material "material_2" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/material_2>
+        )
+        {
+        }
+
+        def Material "ID10" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/ID10>
+        )
+        {
+        }
+
+        def Material "tn__Material002_qGMbpgDpgb0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_qGMbpgDpgb0>
+        )
+        {
+        }
+
+        def Material "tn__Material002_1_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_1_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__yin_c3" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__yin_c3>
+        )
+        {
+        }
+
+        def Material "tn__Material002_2_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_2_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__Material001_qGMbpgDpgb0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material001_qGMbpgDpgb0>
+        )
+        {
+        }
+
+        def Material "tn__Material002_3_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_3_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__Material003_qGMbpgDpgb0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material003_qGMbpgDpgb0>
+        )
+        {
+        }
+
+        def Material "tn__Material004_qGMbpgDpgb0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material004_qGMbpgDpgb0>
+        )
+        {
+        }
+
+        def Material "tn__Material005_qGMbpgDpgb0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material005_qGMbpgDpgb0>
+        )
+        {
+        }
+
+        def Material "tn__yin_1_e5" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__yin_1_e5>
+        )
+        {
+        }
+
+        def Material "tn__Material002_4_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_4_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__Material002_5_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_5_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__Material002_6_nJOfjiFgkg0" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material002_6_nJOfjiFgkg0>
+        )
+        {
+        }
+
+        def Material "tn__akQXZJ" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__akQXZJ>
+        )
+        {
+        }
+
+        def Material "tn__Material087_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material087_qGMWqm9Vhb4>
+        )
+        {
+        }
+
+        def Material "tn__Material__1_025_kMUhnnCnqn5" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material__1_025_kMUhnnCnqn5>
+        )
+        {
+        }
+
+        def Material "tn__Material086_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material086_qGMWqm9Vhb4>
+        )
+        {
+        }
+
+        def Material "tn__Material085_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material085_qGMWqm9Vhb4>
+        )
+        {
+        }
+
+        def Material "tn__Material003_qGMgtWAYmv5" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material003_qGMgtWAYmv5>
+        )
+        {
+        }
+
+        def Material "tn__Material037_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material037_qGMWqm9Vhb4>
+        )
+        {
+        }
+
+        def Material "tn__a0000000000000000000000000000000001_lp0DINj1" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__a0000000000000000000000000000000001_lp0DINj1>
+        )
+        {
+        }
+
+        def Material "tn__Material004_qGMgtWAYmv5" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material004_qGMgtWAYmv5>
+        )
+        {
+        }
+
+        def Material "tn__Material038_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material038_qGMWqm9Vhb4>
+        )
+        {
+        }
+
+        def Material "tn__a0000000000000000000000000000000002_1_is0DINl1" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__a0000000000000000000000000000000002_1_is0DINl1>
+        )
+        {
+        }
+
+        def Material "tn__Material001_qGMWqm9Vhb4" (
+            prepend references = @./MaterialsLibrary.usdc@</Materials/tn__Material001_qGMWqm9Vhb4>
+        )
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "base_link_v2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </dual_nero/Materials/material_1>
+
+                over "tn__base_link021_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__008_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link020_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__004_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link019_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__006_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link018_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__007_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link017_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__005_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link016_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__002_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link004_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__003_y4hfh3Zjx0>
+                }
+
+                over "tn__base_link003_nI" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__001_y4hfh3Zjx0>
+                }
+            }
+
+            over "top_camera_stand_Link"
+            {
+                over "camera_stand_link" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/material_2>
+                }
+
+                over "top_d435_camera_link"
+                {
+                    over "camera_bottom_screw_frame"
+                    {
+                        over "camera_link"
+                        {
+                            over "d435"
+                            {
+                                over "tn__" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_1" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_2" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_3" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_4" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_5" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_6" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_7" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_8" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_9" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_10" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_11" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_12" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_13" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_14" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_15" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_16" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+
+                                over "_17" (
+                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                )
+                                {
+                                    rel material:binding = </dual_nero/Materials/ID10>
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "left_arm_base"
+            {
+                over "arm_base_link" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__Material002_qGMbpgDpgb0>
+                }
+
+                over "left_link1"
+                {
+                    over "arm_link1" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        rel material:binding = </dual_nero/Materials/tn__Material002_1_nJOfjiFgkg0>
+                    }
+
+                    over "left_link2"
+                    {
+                        over "arm_link2"
+                        {
+                            over "GeomSubset_001" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__yin_c3>
+                            }
+
+                            over "GeomSubset_002" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__Material002_2_nJOfjiFgkg0>
+                            }
+                        }
+
+                        over "left_link3"
+                        {
+                            over "arm_link3" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__Material001_qGMbpgDpgb0>
+                            }
+
+                            over "left_link4"
+                            {
+                                over "arm_link4"
+                                {
+                                    over "GeomSubset_001" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material002_3_nJOfjiFgkg0>
+                                    }
+
+                                    over "GeomSubset_002" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material003_qGMbpgDpgb0>
+                                    }
+
+                                    over "GeomSubset_003" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material004_qGMbpgDpgb0>
+                                    }
+
+                                    over "GeomSubset_004" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material005_qGMbpgDpgb0>
+                                    }
+                                }
+
+                                over "left_link5"
+                                {
+                                    over "arm_link5"
+                                    {
+                                        over "tn__Link5008_lC"
+                                        {
+                                            over "GeomSubset_001" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__yin_1_e5>
+                                            }
+
+                                            over "GeomSubset_002" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__Material002_4_nJOfjiFgkg0>
+                                            }
+                                        }
+
+                                        over "tn__Link5001_lC" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                            rel material:binding = </dual_nero/Materials/tn__Material002_4_nJOfjiFgkg0>
+                                        }
+                                    }
+
+                                    over "left_link6"
+                                    {
+                                        over "arm_link6" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                            rel material:binding = </dual_nero/Materials/tn__Material002_5_nJOfjiFgkg0>
+                                        }
+
+                                        over "left_link7"
+                                        {
+                                            over "arm_link7" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__Material002_6_nJOfjiFgkg0>
+                                            }
+
+                                            over "left_gripper_flange"
+                                            {
+                                                over "arm_gripper_flange" (
+                                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                                )
+                                                {
+                                                    rel material:binding = </dual_nero/Materials/tn__akQXZJ>
+                                                }
+
+                                                over "left_gripper_base"
+                                                {
+                                                    over "arm_gripper_base"
+                                                    {
+                                                        over "tn__solid_______________1100_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material087_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "tn__solid_______________1099_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material__1_025_kMUhnnCnqn5>
+                                                        }
+
+                                                        over "tn__solid_______________1098_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material086_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "tn__solid_______________1097_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material085_qGMWqm9Vhb4>
+                                                        }
+                                                    }
+
+                                                    over "left_gripper_link1"
+                                                    {
+                                                        over "arm_gripper_link1"
+                                                        {
+                                                            over "tn__meshe99b91976e0e4fbcb8344819d35b4d25_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material003_qGMgtWAYmv5>
+                                                            }
+
+                                                            over "tn__mesha355752339b64b2caa624f2525141b76_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material037_qGMWqm9Vhb4>
+                                                            }
+
+                                                            over "tn__mesha9c4362f38ef4e05911a27609b059007_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__a0000000000000000000000000000000001_lp0DINj1>
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "left_gripper_link2"
+                                                    {
+                                                        over "arm_gripper_link2"
+                                                        {
+                                                            over "tn__mesha095dd4b2fc946da91d382fabb105222_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material004_qGMgtWAYmv5>
+                                                            }
+
+                                                            over "tn__meshace13aa1610d431782c790b0d2454e35_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material038_qGMWqm9Vhb4>
+                                                            }
+
+                                                            over "tn__mesha018df111b36463f9330b9351d9d4c3e_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__a0000000000000000000000000000000002_1_is0DINl1>
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "left_camera_stand_link"
+                                                    {
+                                                        over "realsense_mid_stand" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material001_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "left_d435_camera_link"
+                                                        {
+                                                            over "left_camera_bottom_screw_frame"
+                                                            {
+                                                                over "left_camera_link"
+                                                                {
+                                                                    over "d435"
+                                                                    {
+                                                                        over "tn__" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_1" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_2" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_3" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_4" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_5" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_6" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_7" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_8" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_9" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_10" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_11" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_12" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_13" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_14" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_15" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_16" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_17" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            over "right_arm_base"
+            {
+                over "arm_base_link" (
+                    prepend apiSchemas = ["MaterialBindingAPI"]
+                )
+                {
+                    rel material:binding = </dual_nero/Materials/tn__Material002_qGMbpgDpgb0>
+                }
+
+                over "right_link1"
+                {
+                    over "arm_link1" (
+                        prepend apiSchemas = ["MaterialBindingAPI"]
+                    )
+                    {
+                        rel material:binding = </dual_nero/Materials/tn__Material002_1_nJOfjiFgkg0>
+                    }
+
+                    over "right_link2"
+                    {
+                        over "arm_link2"
+                        {
+                            over "GeomSubset_001" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__yin_c3>
+                            }
+
+                            over "GeomSubset_002" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__Material002_2_nJOfjiFgkg0>
+                            }
+                        }
+
+                        over "right_link3"
+                        {
+                            over "arm_link3" (
+                                prepend apiSchemas = ["MaterialBindingAPI"]
+                            )
+                            {
+                                rel material:binding = </dual_nero/Materials/tn__Material001_qGMbpgDpgb0>
+                            }
+
+                            over "right_link4"
+                            {
+                                over "arm_link4"
+                                {
+                                    over "GeomSubset_001" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material002_3_nJOfjiFgkg0>
+                                    }
+
+                                    over "GeomSubset_002" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material003_qGMbpgDpgb0>
+                                    }
+
+                                    over "GeomSubset_003" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material004_qGMbpgDpgb0>
+                                    }
+
+                                    over "GeomSubset_004" (
+                                        prepend apiSchemas = ["MaterialBindingAPI"]
+                                    )
+                                    {
+                                        rel material:binding = </dual_nero/Materials/tn__Material005_qGMbpgDpgb0>
+                                    }
+                                }
+
+                                over "right_link5"
+                                {
+                                    over "arm_link5"
+                                    {
+                                        over "tn__Link5008_lC"
+                                        {
+                                            over "GeomSubset_001" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__yin_1_e5>
+                                            }
+
+                                            over "GeomSubset_002" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__Material002_4_nJOfjiFgkg0>
+                                            }
+                                        }
+
+                                        over "tn__Link5001_lC" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                            rel material:binding = </dual_nero/Materials/tn__Material002_4_nJOfjiFgkg0>
+                                        }
+                                    }
+
+                                    over "right_link6"
+                                    {
+                                        over "arm_link6" (
+                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                        )
+                                        {
+                                            rel material:binding = </dual_nero/Materials/tn__Material002_5_nJOfjiFgkg0>
+                                        }
+
+                                        over "right_link7"
+                                        {
+                                            over "arm_link7" (
+                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                            )
+                                            {
+                                                rel material:binding = </dual_nero/Materials/tn__Material002_6_nJOfjiFgkg0>
+                                            }
+
+                                            over "right_gripper_flange"
+                                            {
+                                                over "arm_gripper_flange" (
+                                                    prepend apiSchemas = ["MaterialBindingAPI"]
+                                                )
+                                                {
+                                                    rel material:binding = </dual_nero/Materials/tn__akQXZJ>
+                                                }
+
+                                                over "right_gripper_base"
+                                                {
+                                                    over "arm_gripper_base"
+                                                    {
+                                                        over "tn__solid_______________1100_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material087_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "tn__solid_______________1099_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material__1_025_kMUhnnCnqn5>
+                                                        }
+
+                                                        over "tn__solid_______________1098_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material086_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "tn__solid_______________1097_rZ0Lo0coY0rc6W9" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material085_qGMWqm9Vhb4>
+                                                        }
+                                                    }
+
+                                                    over "right_gripper_link1"
+                                                    {
+                                                        over "arm_gripper_link1"
+                                                        {
+                                                            over "tn__meshe99b91976e0e4fbcb8344819d35b4d25_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material003_qGMgtWAYmv5>
+                                                            }
+
+                                                            over "tn__mesha355752339b64b2caa624f2525141b76_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material037_qGMWqm9Vhb4>
+                                                            }
+
+                                                            over "tn__mesha9c4362f38ef4e05911a27609b059007_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__a0000000000000000000000000000000001_lp0DINj1>
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "right_gripper_link2"
+                                                    {
+                                                        over "arm_gripper_link2"
+                                                        {
+                                                            over "tn__mesha095dd4b2fc946da91d382fabb105222_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material004_qGMgtWAYmv5>
+                                                            }
+
+                                                            over "tn__meshace13aa1610d431782c790b0d2454e35_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__Material038_qGMWqm9Vhb4>
+                                                            }
+
+                                                            over "tn__mesha018df111b36463f9330b9351d9d4c3e_vq0DINS" (
+                                                                prepend apiSchemas = ["MaterialBindingAPI"]
+                                                            )
+                                                            {
+                                                                rel material:binding = </dual_nero/Materials/tn__a0000000000000000000000000000000002_1_is0DINl1>
+                                                            }
+                                                        }
+                                                    }
+
+                                                    over "right_camera_stand_link"
+                                                    {
+                                                        over "realsense_mid_stand" (
+                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                        )
+                                                        {
+                                                            rel material:binding = </dual_nero/Materials/tn__Material001_qGMWqm9Vhb4>
+                                                        }
+
+                                                        over "right_d435_camera_link"
+                                                        {
+                                                            over "right_camera_bottom_screw_frame"
+                                                            {
+                                                                over "right_camera_link"
+                                                                {
+                                                                    over "d435"
+                                                                    {
+                                                                        over "tn__" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_1" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_2" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_3" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_4" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_5" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_6" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_7" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_8" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_9" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_10" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_11" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_12" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_13" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_14" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_15" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_16" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+
+                                                                        over "_17" (
+                                                                            prepend apiSchemas = ["MaterialBindingAPI"]
+                                                                        )
+                                                                        {
+                                                                            rel material:binding = </dual_nero/Materials/ID10>
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

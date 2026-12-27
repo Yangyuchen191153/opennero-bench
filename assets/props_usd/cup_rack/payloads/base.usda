@@ -1,0 +1,310 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "rack_link"
+    doc = """Generated prop payload layer
+"""
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "rack_link" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "rack_link"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.09, -0.045, 1.6763807e-10), (0.09, 0.045, 0.105), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.09, -0.045, 1.6763807e-10), (0.09, 0.045, 0.105)]
+
+    def Scope "Materials"
+    {
+        def Material "walnut" (
+            instanceable = true
+            prepend references = @./materials.usda@</Materials/walnut>
+        )
+        {
+        }
+
+        def Material "walnut_dark" (
+            instanceable = true
+            prepend references = @./materials.usda@</Materials/walnut_dark>
+        )
+        {
+        }
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "rack_link"
+        {
+            def Cylinder "cylinder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.045, -0.045, -0.0075), (0.045, 0.045, 0.0075)]
+                double height = 0.015
+                rel material:binding = </rack_link/Materials/walnut>
+                double radius = 0.045
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.045, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.045, -0.045, -0.0075), (0.045, 0.045, 0.0075)]
+                double height = 0.015
+                rel material:binding = </rack_link/Materials/walnut>
+                double radius = 0.045
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.045, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </rack_link/Materials/walnut>
+                double size = 1
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.09, 0.09, 0.015)
+                double3 xformOp:translate = (0, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.008, -0.008, -0.04), (0.008, 0.008, 0.04)]
+                double height = 0.08
+                rel material:binding = </rack_link/Materials/walnut_dark>
+                double radius = 0.008
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.055)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.025, -0.025, -0.006), (0.025, 0.025, 0.006)]
+                double height = 0.012
+                rel material:binding = </rack_link/Materials/walnut_dark>
+                double radius = 0.025
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.099)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_4" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.008, -0.008, -0.04), (0.008, 0.008, 0.04)]
+                double height = 0.08
+                rel material:binding = </rack_link/Materials/walnut_dark>
+                double radius = 0.008
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.055, 0, 0.055)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_5" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.025, -0.025, -0.006), (0.025, 0.025, 0.006)]
+                double height = 0.012
+                rel material:binding = </rack_link/Materials/walnut_dark>
+                double radius = 0.025
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.055, 0, 0.099)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.045, -0.045, -0.0075), (0.045, 0.045, 0.0075)]
+                double height = 0.015
+                uniform token purpose = "guide"
+                double radius = 0.045
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.045, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.045, -0.045, -0.0075), (0.045, 0.045, 0.0075)]
+                double height = 0.015
+                uniform token purpose = "guide"
+                double radius = 0.045
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.045, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.09, 0.09, 0.015)
+                double3 xformOp:translate = (0, 0, 0.0075)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_8" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.008, -0.008, -0.04), (0.008, 0.008, 0.04)]
+                double height = 0.08
+                uniform token purpose = "guide"
+                double radius = 0.008
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.055)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_9" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.025, -0.025, -0.006), (0.025, 0.025, 0.006)]
+                double height = 0.012
+                uniform token purpose = "guide"
+                double radius = 0.025
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.099)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_10" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.008, -0.008, -0.04), (0.008, 0.008, 0.04)]
+                double height = 0.08
+                uniform token purpose = "guide"
+                double radius = 0.008
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.055, 0, 0.055)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_11" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.025, -0.025, -0.006), (0.025, 0.025, 0.006)]
+                double height = 0.012
+                uniform token purpose = "guide"
+                double radius = 0.025
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (-0.055, 0, 0.099)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+}
+

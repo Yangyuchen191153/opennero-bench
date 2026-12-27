@@ -1,0 +1,737 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.3.2"
+    }
+    defaultPrim = "mug_link"
+    doc = """Generated prop payload layer
+"""
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./robot.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "mug_link" (
+    prepend apiSchemas = ["GeomModelAPI"]
+    assetInfo = {
+        string name = "mug_link"
+    }
+    kind = "component"
+)
+{
+    float3[] extentsHint = [(-0.04250006, -0.04250009, -1.899898e-10), (0.076, 0.04250003, 0.088), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (3.4028235e38, 3.4028235e38, 3.4028235e38), (-3.4028235e38, -3.4028235e38, -3.4028235e38), (-0.04250006, -0.04250009, -1.899898e-10), (0.076, 0.04250003, 0.088)]
+
+    def Scope "Materials"
+    {
+        def Material "blue" (
+            instanceable = true
+            prepend references = @./materials.usda@</Materials/blue>
+        )
+        {
+        }
+    }
+
+    def Scope "Geometry"
+    {
+        def Xform "mug_link"
+        {
+            def Cylinder "cylinder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0425, -0.0425, -0.004), (0.0425, 0.0425, 0.004)]
+                double height = 0.008
+                rel material:binding = </mug_link/Materials/blue>
+                double radius = 0.0425
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0.004)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0405, 0, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.9807852, 0, 0, 0.19509077)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0374, 0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.9238792, 0, 0, 0.38268423)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0286, 0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.8314688, 0, 0, 0.55557144)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0155, 0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_4" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.70710546, 0, 0, 0.7071081)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0, 0.0405, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_5" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.55556834, 0, 0, 0.8314709)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0155, 0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_6" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.3826809, 0, 0, 0.9238806)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0286, 0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_7" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.19508716, 0, 0, 0.9807859)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0374, 0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_8" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (-0.0000036732051, 0, 0, 1)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0405, 0, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_9" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (-0.19509438, 0, 0, 0.9807845)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0374, -0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_10" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (-0.3826877, 0, 0, 0.9238778)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0286, -0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_11" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (-0.5555744, 0, 0, 0.8314668)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0155, -0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_12" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.7071107, 0, 0, -0.70710284)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0, -0.0405, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_13" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.83147293, 0, 0, -0.55556524)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0155, -0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_14" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.923882, 0, 0, -0.38267747)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0286, -0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_15" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                rel material:binding = </mug_link/Materials/blue>
+                double size = 1
+                quatf xformOp:orient = (0.9807866, 0, 0, -0.19508357)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0374, -0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.015), (0.006, 0.006, 0.015)]
+                double height = 0.03
+                rel material:binding = </mug_link/Materials/blue>
+                double radius = 0.006
+                quatf xformOp:orient = (0.70710546, 0, 0.7071081, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.072)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.022), (0.006, 0.006, 0.022)]
+                double height = 0.044
+                rel material:binding = </mug_link/Materials/blue>
+                double radius = 0.006
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.07, 0, 0.051)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_3" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.015), (0.006, 0.006, 0.015)]
+                double height = 0.03
+                rel material:binding = </mug_link/Materials/blue>
+                double radius = 0.006
+                quatf xformOp:orient = (0.70710546, 0, 0.7071081, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.03)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_4" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.0425, -0.0425, -0.004), (0.0425, 0.0425, 0.004)]
+                double height = 0.008
+                uniform token purpose = "guide"
+                double radius = 0.0425
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0.004)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_16" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0405, 0, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_17" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.9807852, 0, 0, 0.19509077)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0374, 0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_18" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.9238792, 0, 0, 0.38268423)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0286, 0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_19" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.8314688, 0, 0, 0.55557144)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0155, 0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_20" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.70710546, 0, 0, 0.7071081)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0, 0.0405, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_21" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.55556834, 0, 0, 0.8314709)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0155, 0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_22" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.3826809, 0, 0, 0.9238806)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0286, 0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_23" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.19508716, 0, 0, 0.9807859)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0374, 0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_24" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.0000036732051, 0, 0, 1)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0405, 0, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_25" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.19509438, 0, 0, 0.9807845)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0374, -0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_26" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.3826877, 0, 0, 0.9238778)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0286, -0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_27" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (-0.5555744, 0, 0, 0.8314668)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (-0.0155, -0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_28" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.7071107, 0, 0, -0.70710284)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0, -0.0405, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_29" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.83147293, 0, 0, -0.55556524)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0155, -0.0374, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_30" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.923882, 0, 0, -0.38267747)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0286, -0.0286, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cube "box_31" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "box"
+                uiHints = {
+                    string displayName = "box"
+                }
+            )
+            {
+                float3[] extent = [(-0.5, -0.5, -0.5), (0.5, 0.5, 0.5)]
+                uniform token purpose = "guide"
+                double size = 1
+                quatf xformOp:orient = (0.9807866, 0, 0, -0.19508357)
+                float3 xformOp:scale = (0.004, 0.0162, 0.08)
+                double3 xformOp:translate = (0.0374, -0.0155, 0.048)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_5" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.015), (0.006, 0.006, 0.015)]
+                double height = 0.03
+                uniform token purpose = "guide"
+                double radius = 0.006
+                quatf xformOp:orient = (0.70710546, 0, 0.7071081, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.072)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_6" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.022), (0.006, 0.006, 0.022)]
+                double height = 0.044
+                uniform token purpose = "guide"
+                double radius = 0.006
+                quatf xformOp:orient = (1, 0, 0, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.07, 0, 0.051)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Cylinder "cylinder_7" (
+                prepend apiSchemas = ["PhysicsCollisionAPI"]
+                displayName = "cylinder"
+                uiHints = {
+                    string displayName = "cylinder"
+                }
+            )
+            {
+                uniform token axis = "Z"
+                float3[] extent = [(-0.006, -0.006, -0.015), (0.006, 0.006, 0.015)]
+                double height = 0.03
+                uniform token purpose = "guide"
+                double radius = 0.006
+                quatf xformOp:orient = (0.70710546, 0, 0.7071081, 0)
+                float3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0.055, 0, 0.03)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+        }
+    }
+
+    def Scope "Physics"
+    {
+    }
+}
+

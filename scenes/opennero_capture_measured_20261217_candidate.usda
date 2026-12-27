@@ -1,0 +1,170 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @opennero_capture_wrist_inward5mm_candidate.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        over "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "measured hand-eye of 2026-12-17; device factory intrinsics of the 848x480 capture mode"
+                                                                                string capture_postprocess = "crop_left=208; output=640x480; rotation=180"
+                                                                                string capture_raw_size = "848x480"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 17.105198
+                                                                            float horizontalAperture = 24
+                                                                            float horizontalApertureOffset = -0.084224194
+                                                                            float verticalAperture = 13.597629
+                                                                            float verticalApertureOffset = 0.2478034
+                                                                            matrix4d xformOp:transform:measured_hand_eye = ( (0.0016517212443562012, 0.9996081028131388, 0.02794481360196409, 0), (-0.016623500128755932, 0.027968436995996222, -0.9994705727411236, 0), (-0.9998604557939076, 0.0011863061655951977, 0.016663181487378644, 0), (-0.00030657799928324875, -0.02347958298787863, 0.00305812671510719, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:measured_hand_eye"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "measured hand-eye of 2026-12-17; device factory intrinsics of the 848x480 capture mode"
+                                                                                string capture_postprocess = "crop_left=208; output=640x480; rotation=180"
+                                                                                string capture_raw_size = "848x480"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            float focalLength = 17.239946
+                                                                            float horizontalAperture = 24
+                                                                            float horizontalApertureOffset = -0.18553594
+                                                                            float verticalAperture = 13.571387
+                                                                            float verticalApertureOffset = 0.42227748
+                                                                            matrix4d xformOp:transform:measured_hand_eye = ( (-0.05327487677159508, 0.9935032720062491, 0.10056359191002463, 0), (0.03178373240070848, 0.10234264385703504, -0.9942413075320456, 0), (-0.9980739360686922, -0.04977179684547803, -0.03702953387663852, 0), (0.006702658987654916, -0.038419166612301964, -0.004623692153954681, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:measured_hand_eye"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                over "preview_head_UNVERIFIED" (
+                                    customData = {
+                                        string calibration_status = "measured hand-eye of 2026-12-17; device factory intrinsics of the 848x480 capture mode"
+                                        string capture_postprocess = "crop_left=80; output=768x480; rotation=0"
+                                        string capture_raw_size = "848x480"
+                                    }
+                                )
+                                {
+                                    float2 clippingRange = (0.05, 10)
+                                    float focalLength = 17.085129
+                                    float horizontalAperture = 24
+                                    float horizontalApertureOffset = -0.092422485
+                                    float verticalAperture = 13.580378
+                                    float verticalApertureOffset = 0.23865367
+                                    matrix4d xformOp:transform:measured_hand_eye = ( (0.013813902696961184, -0.999840055322422, -0.01135957152075302, 0), (0.2374153070508784, -0.0077560382476015155, 0.9713772778115819, 0), (-0.9713100164572672, -0.01611544735829426, 0.23727019257847395, 0), (-0.008668989177702702, 0.012324783893813487, -0.0018521242390237003, 1) )
+                                    uniform token[] xformOpOrder = ["xformOp:transform:measured_hand_eye"]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,148 @@
+{
+ "name": "tidy6x_s6030",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.6,
+    0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.025
+  }
+ },
+ "objects": [
+  {
+   "asset": "stapler",
+   "xy": [
+    0.257,
+    0.143
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "mouse_black",
+   "xy": [
+    0.367,
+    -0.332
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom",
+   "handover": {
+    "xy": [
+     0.24,
+     0.0
+    ],
+    "yaws": [
+     0.0,
+     -15.0,
+     -30.0,
+     -45.0
+    ]
+   }
+  },
+  {
+   "asset": "lip_balm",
+   "xy": [
+    0.275,
+    0.36
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "lipstick",
+   "layer": "top",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 1.0243
+  },
+  {
+   "asset": "tape_roll",
+   "layer": "mid",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 0.937
+  },
+  {
+   "asset": "usb_white",
+   "layer": "bottom",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 0.8517
+  }
+ ],
+ "categories": {
+  "stapler": "stationery",
+  "mouse_black": "electronics",
+  "lip_balm": "medicine",
+  "lipstick": "medicine",
+  "tape_roll": "stationery",
+  "usb_white": "electronics"
+ },
+ "drawer_categories": {
+  "top": "medicine",
+  "mid": "stationery",
+  "bottom": "electronics"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "lip_balm"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "stapler"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "mouse_black"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6030,
+  "lighting": {
+   "scene_dome_intensity": 1050.055,
+   "demo_dome_intensity": 141.737,
+   "demo_key_intensity": 752.684,
+   "demo_key_rotate_xyz_deg": [
+    -38.874,
+    -16.104,
+    28.668
+   ],
+   "demo_key_color": [
+    0.988,
+    0.952,
+    0.893
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.786,
+    0.861,
+    0.818
+   ],
+   "table_roughness": 0.424,
+   "table_texture": "ash_veneer",
+   "table_tile": 0.738
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "name": "dpp_s72008",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.618,
+    -0.135
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "medicine_bottle_amber",
+   "xy": [
+    0.311,
+    0.204
+   ],
+   "yaw_deg": 51.9,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "computer_mouse",
+   "xy": [
+    0.27,
+    -0.021
+   ],
+   "yaw_deg": -13.3,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "stapler",
+   "xy": [
+    0.256,
+    0.317
+   ],
+   "yaw_deg": 65.4,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 72008,
+  "lighting": {
+   "scene_dome_intensity": 915.689,
+   "demo_dome_intensity": 195.561,
+   "demo_key_intensity": 899.875,
+   "demo_key_rotate_xyz_deg": [
+    -30.027,
+    -27.87,
+    34.717
+   ],
+   "demo_key_color": [
+    0.897,
+    0.932,
+    0.972
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.746,
+    0.781,
+    0.728
+   ],
+   "table_roughness": 0.786,
+   "table_texture": "natural_walnut_veneer",
+   "table_tile": 0.8
+  }
+ }
+}

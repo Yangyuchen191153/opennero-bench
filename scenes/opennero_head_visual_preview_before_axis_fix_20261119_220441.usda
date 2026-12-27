@@ -1,0 +1,37 @@
+#usda 1.0
+(
+    subLayers = [
+        @opennero_left_visual_preview.usda@
+    ]
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "top_camera_stand_Link"
+                {
+                    over "top_d435_camera_link"
+                    {
+                        over "camera_bottom_screw_frame"
+                        {
+                            over "camera_link"
+                            {
+                                over "preview_head_UNVERIFIED"
+                                {
+                                    matrix4d xformOp:transform:head_visual_candidate = ( (0.002407764404130882, -0.9995196211365103, 0.03089869954708813, 0), (0.1993639972136594, 0.030758301637326527, 0.9794426596260648, 0), (-0.9799225475952507, 0.003801821078676461, 0.199342285707071, 0), (-0.012810529053392972, 0.00897372905909772, -0.030374474509996086, 1) )
+                                    uniform token[] xformOpOrder = ["xformOp:transform:head_visual_candidate"]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

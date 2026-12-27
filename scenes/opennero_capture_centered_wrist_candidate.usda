@@ -1,0 +1,128 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    framesPerSecond = 60
+    metersPerUnit = 1
+    subLayers = [
+        @opennero_capture_symmetry_candidate.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Geometry"
+        {
+            over "base_link"
+            {
+                over "left_arm_base"
+                {
+                    over "left_link1"
+                    {
+                        over "left_link2"
+                        {
+                            over "left_link3"
+                            {
+                                over "left_link4"
+                                {
+                                    over "left_link5"
+                                    {
+                                        over "left_link6"
+                                        {
+                                            over "left_link7"
+                                            {
+                                                over "left_gripper_flange"
+                                                {
+                                                    over "left_gripper_base"
+                                                    {
+                                                        over "left_camera_stand_link"
+                                                        {
+                                                            over "left_d435_camera_link"
+                                                            {
+                                                                over "left_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "left_camera_link"
+                                                                    {
+                                                                        over "preview_left_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "visual right-translation candidate; rotation unchanged; not measured hand-eye"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            matrix4d xformOp:transform:jaw_centered_translation = ( (-0.01817197088957352, 0.9925035158089205, -0.12085756319288918, 0), (-0.07641926202796669, -0.12190266627583878, -0.9895957944261592, 0), (-0.9969101643904974, -0.008747060179057378, 0.07806159794120704, 0), (0.0023584570038505392, -0.028609454741543035, 0.011009836583292715, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:jaw_centered_translation"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                over "right_arm_base"
+                {
+                    over "right_link1"
+                    {
+                        over "right_link2"
+                        {
+                            over "right_link3"
+                            {
+                                over "right_link4"
+                                {
+                                    over "right_link5"
+                                    {
+                                        over "right_link6"
+                                        {
+                                            over "right_link7"
+                                            {
+                                                over "right_gripper_flange"
+                                                {
+                                                    over "right_gripper_base"
+                                                    {
+                                                        over "right_camera_stand_link"
+                                                        {
+                                                            over "right_d435_camera_link"
+                                                            {
+                                                                over "right_camera_bottom_screw_frame"
+                                                                {
+                                                                    over "right_camera_link"
+                                                                    {
+                                                                        over "preview_right_wrist_UNVERIFIED" (
+                                                                            customData = {
+                                                                                string calibration_status = "visual right-translation candidate; rotation unchanged; not measured hand-eye"
+                                                                            }
+                                                                        )
+                                                                        {
+                                                                            matrix4d xformOp:transform:jaw_centered_translation = ( (0.002479805311138004, 0.9997688893855303, 0.021354586918111103, 0), (-0.016985251160772943, 0.021393682581807943, -0.9996268361686744, 0), (-0.9998526650505185, 0.002116166915249066, 0.017034377856631512, 0), (0.00007701973709279899, -0.032694927777963234, 0.0037114244555254594, 1) )
+                                                                            uniform token[] xformOpOrder = ["xformOp:transform:jaw_centered_translation"]
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

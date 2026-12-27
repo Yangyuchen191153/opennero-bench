@@ -1,0 +1,30 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "build_table_props_v3.py"
+    }
+    defaultPrim = "lip_balm_link"
+    endTimeCode = 1000000
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Z"
+)
+
+over "lip_balm_link" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    rel isaac:physics:robotJoints
+    prepend rel isaac:physics:robotLinks = </lip_balm_link/Geometry/lip_balm_link>
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "lip_balm_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+        }
+    }
+}

@@ -1,0 +1,75 @@
+{
+ "name": "dpp_s72002",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.639,
+    0.171
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "computer_mouse",
+   "xy": [
+    0.236,
+    0.008
+   ],
+   "yaw_deg": 48.9,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "stapler",
+   "xy": [
+    0.278,
+    -0.148
+   ],
+   "yaw_deg": 63.6,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "eraser_2b",
+   "xy": [
+    0.277,
+    -0.286
+   ],
+   "yaw_deg": -53.3,
+   "target": "cabinet",
+   "layer": "bottom"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [],
+ "visual": {
+  "seed": 72002,
+  "lighting": {
+   "scene_dome_intensity": 944.221,
+   "demo_dome_intensity": 152.394,
+   "demo_key_intensity": 556.384,
+   "demo_key_rotate_xyz_deg": [
+    -40.293,
+    -15.042,
+    7.793
+   ],
+   "demo_key_color": [
+    0.916,
+    0.923,
+    0.967
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.653,
+    0.662,
+    0.719
+   ],
+   "table_roughness": 0.726,
+   "table_texture": "ash_veneer",
+   "table_tile": 0.799
+  }
+ }
+}
