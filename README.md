@@ -1,215 +1,267 @@
-# OpenNero Real-to-Sim Manipulation Benchmark
+# OpenNero Bench
 
-Bimanual tabletop manipulation tasks on the **Open Nero** dual-arm workstation in **Isaac Sim 6.2 / Isaac Lab 3.0**, aligned to measured real-robot cameras and evaluated by a **state-only closed-loop scorer**.
+**A real-to-sim bimanual manipulation benchmark on the Open Nero dual-arm workstation**, built with Isaac Sim 6.2 / Isaac Lab 3.0, measured camera calibration, seeded visual & spatial randomization, and state-only closed-loop scoring.
 
-This repository contains the task definitions, layout generators, physics-based expert demonstrator, independent trajectory auditor, closed-loop policy evaluation harness, and scene/prop assets for two initial tasks.
+![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-6.2-76B900?style=flat-square)
+![Isaac Lab](https://img.shields.io/badge/Isaac_Lab-3.0-76B900?style=flat-square)
+![Physics](https://img.shields.io/badge/Physics-240_Hz-2E7D6B?style=flat-square)
+![Policy rate](https://img.shields.io/badge/Policy_rate-15_Hz-2E7D6B?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-4B5563?style=flat-square)
+
+> **Status:** Private preview with two initial tasks. Expert demonstrations and reference episodes are independently verified against physical traces; policy benchmark scores are produced separately via closed-loop rollouts.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>Task 1 · Drawer Pick-and-Place</b><br/>
+      <a href="layouts/drawer_pick_place/showcase/tidy6x_s6019.json"><img src="docs/media/task1_s6019.gif" width="100%" alt="Drawer Pick-and-Place demo"/></a><br/>
+      <sub>Pull drawer → look inside → grasp → place → close · <a href="layouts/drawer_pick_place/showcase/tidy6x_s6019.json">layout JSON</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <b>Task 2 · Drawer + Mug Hanging</b><br/>
+      <a href="layouts/drawer_mug_rack/tidy2x_s2090_d1.json"><img src="docs/media/task2_s2090.gif" width="100%" alt="Drawer and mug hanging demo"/></a><br/>
+      <sub>180° wrist roll & mouth-down rack hang + drawer placement · <a href="layouts/drawer_mug_rack/tidy2x_s2090_d1.json">layout JSON</a></sub>
+    </td>
+  </tr>
+</table>
+
+**Jump to:** [Tasks](#tasks) · [Simulation showcase](#simulation-showcase) · [Real-to-Sim alignment](#real-to-sim-alignment) · [Observation & policy interface](#observation-action-and-policy-interface) · [Scoring & auditing](#scoring-and-independent-auditing) · [Quickstart](#quickstart) · [Data export](#lerobot-dataset-export)
 
 ---
 
 ## Tasks
 
-### Task 1 — Drawer Pick-and-Place (`drawer_pick_place`)
+| | **Task 1 — Drawer Pick-and-Place** | **Task 2 — Drawer + Mug Hanging** |
+| --- | --- | --- |
+| ID | `drawer_pick_place` | `drawer_mug_rack` |
+| Goal | Place each tabletop object into its target drawer of a 3-drawer cabinet and close the drawer | Complete drawer placements **and** hang a mug mouth-down on a wooden mug rack peg |
+| Subgoals per episode | **2–3** drawer placements (in official generated layouts) | **2–4** subgoals: 1 mug-rack hang + 1–3 drawer placements |
+| Distinguishing skill | Drawer handle grasp/pull, tilted tabletop grasp, placement into shallow drawer cavities, clean panel push-close | **180° wrist roll** and inverted seating on a peg; 2-subgoal to 4-subgoal sequencing |
+| Mug rack present | No | Yes (`rack`) |
+| Randomization | Object positions & yaw, target drawer layers (`top`/`mid`/`bottom`), cabinet `xy`, lighting intensity & key-light pose/colour, tabletop material/wood texture; optional handover waypoints | Cabinet & rack positions (left/right swaps), mug colour, drawer objects & layers, handover/parallel layout support, seeded lighting & material variation |
+| Layout files | [`layouts/drawer_pick_place/`](layouts/drawer_pick_place/) | [`layouts/drawer_mug_rack/`](layouts/drawer_mug_rack/) |
+| Generator | [`scripts/gen_drawer_pick_place.py`](scripts/gen_drawer_pick_place.py) | [`scripts/gen_tidy_layout_v2.py`](scripts/gen_tidy_layout_v2.py) |
+| Official splits | [`splits/task1_drawer_pick_place.json`](splits/task1_drawer_pick_place.json) — **40 train / 10 val / 10 test** (disjoint seeds `70000–70039`, `71000–71009`, `72000–72009`) + 3 showcase layouts | [`splits/task2_drawer_mug_rack.json`](splits/task2_drawer_mug_rack.json) — **597 train / 299 eval** layout entries with disjoint seed sets |
 
-- **Goal:** Pick tabletop objects and place each into its designated drawer of a three-drawer cabinet (`top`, `mid`, or `bottom`), then leave every target drawer closed with hands released.
-- **Episode structure:** A layout specifies 2–3 tabletop objects, each with a `layer` target and a spatial pose (`xy`, `yaw_deg`). The cabinet position is randomized; there is **no mug rack**.
-- **Variations:** Object poses and orientations, drawer-layer assignments, cabinet position, tabletop lighting and surface texture (seeded `visual` block), and optional bimanual handover on layouts that specify a `handover` waypoint.
-- **Reference layouts:** `layouts/drawer_pick_place/` (official splits) and `layouts/drawer_pick_place/showcase/` (the exact layouts used in the website's showcase videos).
-- **Generator:** `scripts/gen_drawer_pick_place.py`.
-
-### Task 2 — Drawer Pick-and-Place + Mug Hanging (`drawer_mug_rack`)
-
-- **Goal:** Complete the drawer placement tasks **and** hang a mug mouth-down on a peg of the wooden mug rack.
-- **Why it is harder:** Hanging on the rack requires a 180° wrist roll, accurate peg alignment, and upright inverted seating (object z-axis tilt > 155°). An episode has **1 mug-rack subgoal plus 1–3 drawer subgoals** (2–4 subgoals total).
-- **Variations:** Cabinet and rack positions (including left/right side swaps), mug colour, drawer object set and layers, bimanual handover or parallel-arm configurations on supported layouts, and seeded lighting/material variation.
-- **Reference layouts:** `layouts/drawer_mug_rack/tidy2x_*.json`, generated by `scripts/gen_tidy_layout_v2.py` (official seed splits in `splits/task2_drawer_mug_rack.json`).
+Single-object scenarios (`--scenario drawer|mugrack|trash`) are also supported on `layouts/default.json` for quick hardware/sim sanity checks.
 
 ---
 
-## Observation, Action, and Episode Timing
+## Simulation showcase
+
+Every clip below comes from a **physical Isaac Sim rollout that passed independent trajectory auditing**, rendered by **synchronized state replay** (rendering never advances simulation physics). Object motion is held by **contact friction and mimic-coupled gripper fingers**, never welded to a hand.
+
+GIFs are two-clip, time-compressed highlight montages of the full episodes. Each links to the exact layout JSON.
+
+### Task 1 · Drawer Pick-and-Place
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/task1_s6019.gif" width="100%" alt="Task 1 s6019"/></td>
+    <td width="33%" align="center"><img src="docs/media/task1_s6030.gif" width="100%" alt="Task 1 s6030"/></td>
+    <td width="33%" align="center"><img src="docs/media/task1_s6337.gif" width="100%" alt="Task 1 s6337"/></td>
+  </tr>
+  <tr valign="top">
+    <td>
+      <b>Oak veneer · soft daylight</b><br/>
+      <sub>3 drawer placements: iodine bottle → mid, glue stick → bottom, battery box → top. Cabinet at (0.64, +0.20).</sub><br/>
+      <a href="layouts/drawer_pick_place/showcase/tidy6x_s6019.json">layout JSON</a>
+    </td>
+    <td>
+      <b>Ash veneer · crisp diagonal shadows</b><br/>
+      <sub>3 placements with <b>bimanual handover</b>: stapler → mid, black mouse → bottom, lip balm → top. Cabinet at (0.60, +0.20).</sub><br/>
+      <a href="layouts/drawer_pick_place/showcase/tidy6x_s6030.json">layout JSON</a>
+    </td>
+    <td>
+      <b>Hinoki planks · dim ambient, warm key</b><br/>
+      <sub>3 placements with <b>bimanual handover</b>: lipstick → bottom, stapler → top, earbuds case → mid. Cabinet at (0.60, −0.12).</sub><br/>
+      <a href="layouts/drawer_pick_place/showcase/tidy6x_s6337.json">layout JSON</a>
+    </td>
+  </tr>
+</table>
+
+### Task 2 · Drawer + Mug Hanging
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="docs/media/task2_s2090.gif" width="100%" alt="Task 2 s2090"/></td>
+    <td width="33%" align="center"><img src="docs/media/task2_s2014.gif" width="100%" alt="Task 2 s2014"/></td>
+    <td width="33%" align="center"><img src="docs/media/task2_s2081.gif" width="100%" alt="Task 2 s2081"/></td>
+  </tr>
+  <tr valign="top">
+    <td>
+      <b>Bright high-key light · minimal layout</b><br/>
+      <sub>2 subgoals: cream mug → rack, medicine bottle → bottom drawer. Cabinet (0.52, +0.12), rack (0.54, −0.20).</sub><br/>
+      <a href="layouts/drawer_mug_rack/tidy2x_s2090_d1.json">layout JSON</a>
+    </td>
+    <td>
+      <b>Strong directional key · long shadows</b><br/>
+      <sub>4 subgoals + handover: pink mug → rack, earbuds case → mid (handover), lipstick → bottom, bottle → top. Rack at (0.44, −0.28).</sub><br/>
+      <a href="layouts/drawer_mug_rack/tidy2x_s2014_d3.json">layout JSON</a>
+    </td>
+    <td>
+      <b>Warm side light · mirrored fixtures</b><br/>
+      <sub>3 subgoals: pink mug → rack (rack on +y side), stapler → bottom, computer mouse → mid. Cabinet (0.58, −0.16), rack (0.44, +0.24).</sub><br/>
+      <a href="layouts/drawer_mug_rack/tidy2x_s2081_d2.json">layout JSON</a>
+    </td>
+  </tr>
+</table>
+
+> **Replay note:** Each MP4 frame shows the robot's three cameras — **head view on top, left/right wrist views on the bottom** — with episode and phase labels. Five of the six historical showcase layouts record 25 mm cabinet foot stand-in pads (`feet_m: 0.025`, `tidy6x_s6337` uses 5 mm); newly generated official Task 1 layouts use the measured **5 mm** (`0.005`) foot height.
+
+---
+
+## Real-to-Sim alignment
+
+<p align="center">
+  <img src="docs/media/workstation.svg" width="820" alt="Open Nero workstation and camera rig schematic"/>
+</p>
+
+- **Measured hand-eye calibration (2026-12-17):** Real cameras stream 848×480 YUYV at 15 fps.
+  - **Head:** x-crop `80..847` → **768×480**, horizontal FOV aligned to measured **64.9°** (narrowed from a nominal 90° model).
+  - **Wrists:** x-crop `208..847` → **640×480**, rotated **180°** to reproduce the real inverted wrist camera mount.
+  - **Documented visual pitch offsets** on top of calibration: head `−1°`, left wrist `−5.7°` (explicitly logged as visual refinements, not remeasured hand-eye parameters).
+- **Cabinet geometry measured on the real fixture:** Handle centres are at 60 / 145 / 230 mm above the table. With measured 5 mm foot pads, the simulated asset's handle balls sit at **59.7 / 145.0 / 232.3 mm**.
+- **Actuator & contact realism:** 240 Hz PhysX, solver contact parameters tuned and validated on physical grasp metrics; gripper width mapped to two finger joints with mimic coupling; object retention relies on real contact friction.
+
+---
+
+## Observation, action, and policy interface
 
 | Item | Specification |
 | --- | --- |
 | Robot | Open Nero dual 7-DoF arms with parallel grippers |
-| Policy rate | **15 Hz** (240 Hz physics; 16 physics ticks per policy step, trace recorded every 8 ticks) |
-| Observation `state` | 16 floats: left 7 joints (rad), right 7 joints (rad), left gripper width (m), right gripper width (m) |
-| Observation `images` | Returned when `--render` is passed: `head`, `left_wrist`, `right_wrist` uint8 RGB arrays (head 768×480, wrists 640×480) |
-| Action | 16 floats: next joint/gripper target (linearly ramped across the control step under default `--hold ramp`) |
-| Termination | Policy callable returns `None` (or `--max-steps` is reached); environment holds the last action for `--final-hold-seconds` (default 1.5 s) before scoring |
+| Control / physics rate | **15 Hz** policy steps over **240 Hz** PhysX (16 physics ticks per step, trace logged every 8 ticks) |
+| `obs["state"]` | 16 floats: left 7 joints (rad), right 7 joints (rad), left gripper width (m), right gripper width (m) |
+| `obs["images"]` | Returned **when `--render` is set**: `head` (768×480), `left_wrist` (640×480), `right_wrist` (640×480) uint8 RGB arrays |
+| Other `obs` keys | `step` (policy steps elapsed), `time_s` |
+| Action | 16 floats: next joint/gripper target. Default `--hold ramp` linearly ramps from previous target across the step |
+| Episode end | Policy callable returns `None` (or `--max-steps` reached), then last action held for `--final-hold-seconds` (default **1.5 s**) before scoring |
 
-The closed-loop environment **never exposes expert phase labels, object ground-truth poses, or per-task bookkeeping** to the policy. Policies interact with `tidy_eval_env_v2.py` purely through observations and 16-dim actions.
+**Closed-loop evaluation (`scripts/tidy_eval_env_v2.py`) gives policies only observations and instruction metadata** — no expert phase labels, no object ground-truth poses, and no task bookkeeping. Initial reset advances 8 physics ticks so the first observation matches frame 0 of the expert dataset convention.
 
-### Policy interface
-
-Pass `--policy module:function` to `tidy_eval_env_v2.py` (with `--policy-dir` prepended to `sys.path`). The function receives `info` (including `instruction`, `state_names`, `rate_hz`, `image_sizes`) and returns a callable `policy(obs) -> action | None`.
-
-A minimal template is provided in `examples/hold_policy.py`:
+Pass `--policy module:function` (plus `--policy-dir` for its search path). The entry function receives `info` (`instruction`, `state_names`, `rate_hz`, `image_sizes`, etc.) and returns `policy(obs) -> action_16d | None`. See [`examples/hold_policy.py`](examples/hold_policy.py):
 
 ```python
 def make_policy(info):
     def policy(obs):
-        return list(obs["state"])  # 16-dim target; return None to finish the episode
+        return list(obs["state"])  # return a 16-dim target, or None to finish the episode
     return policy
 ```
 
 ---
 
-## Scoring and Independent Auditing
+## Scoring and independent auditing
 
-### 1. Closed-loop policy scoring (`scripts/score_tidy_run.py`)
+### Closed-loop policy scoring — `scripts/score_tidy_run.py`
 
-Called automatically at the end of every `tidy_eval_env_v2.py` rollout and saved to `OUTPUT_DIR/score.json` (with the full trace in `traj_tidy.json`). It judges **only the recorded physical trace**, never the controller's phase labels.
+Runs automatically at the end of every `tidy_eval_env_v2.py` rollout and writes `OUTPUT_DIR/score.json` (plus the full trace `traj_tidy.json` and `result.json`). It inspects **only the recorded physical trace**, never controller phase labels.
 
-For each object in `layout["objects"]`, subgoal success requires:
+For each object in `layout["objects"]`, its subgoal passes iff **all** applicable checks hold:
 
-- **Drawer target:**
-  - Object centre within 0.12 m of cabinet centre in x and y;
-  - Height within the drawer's resting band (`[-0.005, 0.045]` m above the measured drawer floor);
-  - Target drawer closed: prismatic joint displacement `< 0.015 m`.
-- **Mug rack target:**
-  - Object on the near peg within `(0.02, 0.02, 0.015)` m of `(rack_x - PEG_DX, rack_y, TABLE_Z + 0.113)`;
-  - Mouth-down orientation: tilt of the object's z-axis from world up `> 155°`.
-- **Common stability & release checks (every target):**
-  - Resting pose: orientation matches the asset's resting axis (upright `< 20°` or lying along its symmetry axis within `20°`);
-  - Stable over the last 30 trace samples (~1 s): translation `< 0.002 m`, rotation `< 2°`;
-  - Hands released: maximum finger contact force over the tail `< 0.05 N`.
-
-Reported fields:
-
-- `success`: `true` only when **all** subgoals succeed (`done == len(tasks)`);
-- `score`: fraction of subgoals succeeded (`done / len(tasks)`);
-- `collateral_damage`: `true` if any object ends up outside the tabletop bounds (`TABLE_XY = ((-0.05, 0.85), (-0.65, 0.65))`);
-- Per-task boolean check breakdown and measured deviations.
-
-### 2. Expert trajectory auditing (`scripts/audit_prop_run.py`)
-
-Expert trajectories are accepted **only if** the independent auditor passes before any demo or dataset capture is published. The auditor checks dense trace timing, bilateral finger contact forces, in-hand object slip/rotation, and post-release resting stability:
-
-| Criterion | Threshold |
+| Check | Threshold |
 | --- | --- |
-| Max relative slip while carrying | `< 8 mm` (demos typically ~0.01–0.06 mm) |
-| Max relative rotation while carrying | `< 12°` |
-| Bilateral finger contact fraction | `> 0.95` (demo runs typically 1.00) |
-| Post-release drift over final 1 s | `< 2 mm` and `< 2°` |
-| Final hand contact force | `< 0.05 N` |
-| Bimanual handover (when present) | Giver carry meets the same slip/contact limits; set-down point within 2 cm of planned handover `xy` |
+| Drawer placement position | Within `0.12 m` of cabinet centre in x and y, and within `[-0.005, 0.045] m` above the measured drawer floor |
+| Drawer closed | Target drawer prismatic joint `< 0.015 m` |
+| Mug on rack peg | Within `(0.02, 0.02, 0.015) m` of `(rack_x − 0.055, rack_y, TABLE_Z + 0.113)` and **tilt > 155°** (mouth-down) |
+| Resting orientation | Upright `< 20°` tilt (or lying within `20°` of its symmetry axis for cylinder-axis assets) |
+| Stability after release | Last 30 trace samples (~1 s): max translation `< 2 mm`, max rotation `< 2°` |
+| Hands released | Max finger contact force in tail `< 0.05 N` |
 
-> **Note on reported numbers:** Videos and reference episodes in this repository are expert demonstrations verified by this auditor. Policy benchmark success rates must be reported separately from closed-loop rollouts on fixed splits (see below); expert verification pass rate is **not** policy success rate.
+Episode-level outputs:
 
----
+- `success`: `true` iff **every** subgoal succeeds;
+- `score`: subgoal completion fraction `done / total`;
+- `collateral_damage`: `true` if any object ends outside tabletop bounds `x ∈ [−0.05, 0.85]`, `y ∈ [−0.65, 0.65]` (or off the table);
+- Per-subgoal boolean check breakdown and measured deviations.
 
-## Simulation Showcase Layouts
+### Independent expert trajectory audit — `scripts/audit_prop_run.py`
 
-The six videos shown on the project website correspond 1-to-1 to these layout JSON files in this repository:
+Before an expert episode is used for demos or LeRobot capture, the auditor re-checks the dense recorded trace and hashes both files:
 
-| Task | Video stem | Layout file |
-| --- | --- | --- |
-| 1. Drawer Pick-and-Place | `tidy6x_s6019` | `layouts/drawer_pick_place/showcase/tidy6x_s6019.json` |
-| 1. Drawer Pick-and-Place | `tidy6x_s6030` | `layouts/drawer_pick_place/showcase/tidy6x_s6030.json` |
-| 1. Drawer Pick-and-Place | `tidy6x_s6337` | `layouts/drawer_pick_place/showcase/tidy6x_s6337.json` |
-| 2. Drawer + Mug Rack | `tidy2x_s2090_d1` | `layouts/drawer_mug_rack/tidy2x_s2090_d1.json` |
-| 2. Drawer + Mug Rack | `tidy2x_s2014_d3` | `layouts/drawer_mug_rack/tidy2x_s2014_d3.json` |
-| 2. Drawer + Mug Rack | `tidy2x_s2081_d2` | `layouts/drawer_mug_rack/tidy2x_s2081_d2.json` |
+| Audit criterion | Threshold |
+| --- | --- |
+| Carry relative slip / rotation | `< 8 mm` / `< 12°` (verified demos typically ~0.01–0.06 mm slip) |
+| Bilateral finger contact fraction | `> 0.95` (demo runs typically 1.00; finger force > 0.02 N on both fingers) |
+| Post-release 1 s stability | `< 2 mm` and `< 2°` drift; hand contact `< 0.05 N` |
+| Final target placement | Inside bin bounds / on peg mouth-down / inside closed target drawer |
+| Bimanual handover (when present) | Giver carry meets the same slip/contact thresholds; set-down position within 2 cm of planned `handover.xy` |
 
-Note: these historical showcase runs were recorded with 25 mm cabinet foot stand-in pads (`feet_m: 0.025`) on five of six layouts (`tidy6x_s6337` uses the measured 5 mm pads). Newly generated Task 1 layouts default to the measured `0.005` m foot height.
-
----
-
-## Real-to-Sim Alignment
-
-- **Rendering & physics:** Isaac Sim 6.2 with Isaac Lab 3.0. Physics runs at 240 Hz; rendering replays measured states without advancing physics, so a rendered video is a faithful state-synchronized replay of a verified physical rollout.
-- **Cameras (measured 2026-12-17 hand-eye calibration):**
-  - Real cameras output 848×480 YUYV at 15 fps.
-  - Head view: x-crop `80..847` → **768×480**, horizontal FOV aligned to measured **64.9°**.
-  - Wrist views: x-crop `208..847` → **640×480**, rotated 180° to match the real wrist mounting inversion.
-  - Documented visual pitch offsets applied on top of the calibration: head `-1°`, left wrist `-5.7°`.
-  - `config/camera_capture_profiles_measured_20261217.json` and `scenes/opennero_capture_measured_20261217_candidate.usda` define the capture camera rig.
-- **Cabinet geometry:** Measured handle heights are 60 / 145 / 230 mm above the table. With the measured 5 mm foot pads, the asset's handle centres sit at 59.7 / 145.0 / 232.3 mm. The 5 mm offset is physically modelled (`CAB_FEET = 0.005`).
-
----
-
-## Repository Layout
-
-```text
-assets/                 Prop/cabinet/rack USD, textures, dual_nero robot USD, robot URDF + meshes
-config/                 Measured camera capture profiles and kinematic/teleop offset config
-examples/               Minimal policy template
-layouts/
-  default.json          Single-object layout for single-scenario runs
-  drawer_pick_place/    Task 1 pure drawer pick-and-place layouts (+ showcase/)
-  drawer_mug_rack/      Task 2 layouts with mug rack (tidy2x_*) + generator reach grids
-scenes/                 USD scene layers (references rewritten relative to this repo)
-scripts/                Expert demonstrator, auditor, generators, eval harness, scorers, exporters
-splits/                 Official train/eval seed layout lists
-```
-
----
-
-## Setup
-
-Tested environment on Ubuntu 24.04:
-
-- Isaac Sim **6.2.0**, Isaac Lab **3.0.0**, Python **3.12**, PyTorch **2.11** (cu130)
-- cuRobo (continuous seeded IK)
-- Python packages: `numpy`, `scipy`, `pinocchio` (`libpinocchio`), `coal` (`coal==3.0.3`, `libcoal==3.0.3`), `pyyaml`, `Pillow`
-- `ffmpeg` on `PATH` (for demo video encoding)
-
-Point `OPENNERO_PYTHON` at the Python interpreter of your Isaac Sim / Isaac Lab virtual environment:
-
-```bash
-export OPENNERO_PYTHON=/path/to/venv-isaac6/bin/python
-```
-
-Optional for exporting LeRobot datasets with `scripts/export_sim_lerobot.py`: install `lerobot` (v3 dataset format) in the environment, or set `OPENNERO_PLATFORM_ROOT` to a directory containing a compatible `lerobot` package. `dataset_alignment.py` is bundled locally.
+> **Expert audit pass rate ≠ policy benchmark success rate.** Reference videos and demonstrations show expert trajectories passing the physical auditor. Compare policies by running closed-loop rollouts over the fixed `splits/` layout lists with identical `--rate`, `--hold`, and `--final-hold-seconds` settings, and report mean `success`, mean `score`, and `collateral_damage` rate.
 
 ---
 
 ## Quickstart
 
-### 1. Run an expert task with independent audit and video replay
+### 1. Environment setup
+
+Tested on Ubuntu 24.04 with **Isaac Sim 6.2.0**, **Isaac Lab 3.0.0**, Python **3.12**, PyTorch **2.11 (cu130)**. Third-party frameworks are **not vendored** in this repository.
+
+Additional Python/native dependencies: `cuRobo` (IK solver), `numpy`, `scipy`, `pinocchio` (`libpinocchio`), `coal` (`coal==3.0.3`, `libcoal==3.0.3`), `pyyaml`, `Pillow`, plus `ffmpeg` on `PATH`.
 
 ```bash
-# Single-object drawer placement
-OPENNERO_PYTHON=$OPENNERO_PYTHON SIM_GPU=0 bash scripts/run_expert.sh outputs/drawer_top \
+export OPENNERO_PYTHON=/path/to/venv-isaac6/bin/python
+export SIM_GPU=0          # GPU for physics
+export RENDER_GPU=0       # GPU for RTX video rendering (if separate from physics GPU)
+```
+
+All scene USD layers, robot USD (`dual_nero`), prop/fixture USDs, textures, and the robot URDF/meshes are included under `assets/` and `scenes/` with repo-relative references. The cuRobo planner rewrites `package://` mesh URIs to the bundled absolute mesh directory at runtime.
+
+### 2. Generate a verified expert demo + video
+
+```bash
+# Single-object drawer placement on the default layout
+bash scripts/run_expert.sh outputs/drawer_top \
     --scenario drawer --layer top --layout default
 
-# Multi-object Task 1 layout (drawer pick-and-place)
-OPENNERO_PYTHON=$OPENNERO_PYTHON SIM_GPU=0 bash scripts/run_expert.sh outputs/task1_dpp \
+# Task 1: pure drawer pick-and-place layout
+bash scripts/run_expert.sh outputs/task1_dpp_s70000 \
     --layout layouts/drawer_pick_place/dpp_s70000.json --tidy
 
-# Task 2 layout (drawer placement + mug rack)
-OPENNERO_PYTHON=$OPENNERO_PYTHON SIM_GPU=0 bash scripts/run_expert.sh outputs/task2_mug \
+# Task 2: drawer placement + mug rack
+bash scripts/run_expert.sh outputs/task2_s2090 \
     --layout layouts/drawer_mug_rack/tidy2x_s2090_d1.json --tidy
 ```
 
-Each run directory contains `result.json` (physics + grasp checks), `independent_verification.json` (auditor output and SHA-256 hashes), `traj_*.json` (recorded physical trace), and `<name>_demo.mp4` (rendered synchronized replay).
+`run_expert.sh` chains four steps: physical rollout (`--record`) → independent audit (`audit_prop_run.py`) → state-only replay export → RTX synchronized video rendering (`render_prop_demo.py`). Output directory contains `result.json`, `independent_verification.json`, `traj_*.json`, and `<name>_demo.mp4`.
 
-### 2. Generate layouts
+### 3. Generate new layouts
 
 ```bash
-# Task 1: pure drawer pick-and-place layouts (default seed 70000+, 60 layouts)
-$OPENNERO_PYTHON scripts/gen_drawer_pick_place.py --start-seed 70000 --count 60
+# Task 1: pure drawer pick-and-place (cabinet only, no survey tasks)
+$OPENNERO_PYTHON scripts/gen_drawer_pick_place.py --start-seed 73000 --count 50
 
-# Task 2: cabinet + mug rack layouts (1..3 drawer objects plus one mug)
-$OPENNERO_PYTHON scripts/gen_tidy_layout_v2.py --seeds 2000,2001,2002 --drawer 2
+# Task 2: cabinet + mug rack layouts (--drawer 1|2|3 sets number of drawer objects)
+$OPENNERO_PYTHON scripts/gen_tidy_layout_v2.py --seeds 2100,2101,2102 --drawer 2
 ```
 
-### 3. Evaluate a policy in closed loop
+Layout generation validates non-overlap, drawer sweep clearance, layer fit, and reachability lookup grids (`layouts/*reach*.json` and `layouts/drawer_mug_rack/*grid*.json`).
+
+### 4. Run a closed-loop policy rollout
 
 ```bash
-# With a policy module
+# Policy module interface
 bash scripts/run_eval.sh layouts/drawer_mug_rack/tidy2x_s2090_d1.json 0 outputs/eval_s2090 \
     --policy my_policy:make_policy --policy-dir /path/to/policies --render --max-steps 6000
 
-# Sanity replay of a verified expert trace inside the closed-loop harness
+# Replay a recorded trace inside the closed-loop harness (verifies env timing/scoring)
 bash scripts/run_eval.sh layouts/drawer_mug_rack/tidy2x_s2090_d1.json 0 outputs/replay_s2090 \
     --policy replay:/path/to/traj_tidy.json --max-steps 6000
 ```
 
-Recommended protocol for comparable benchmark numbers: report mean episode success (`success`), mean subgoal score (`score`), and collateral-damage rate over all fixed evaluation layouts in the official split files (`splits/`), using the same `--rate`, `--hold`, and `--final-hold-seconds` defaults.
+Because `obs["images"]` is only rendered when `--render` is enabled, vision-based policies must pass `--render`. Set `--max-steps` to enforce a fixed episode budget across methods.
 
-### 4. Capture dataset frames and export to LeRobot
+---
 
-`capture_tidy_dataset_v2.py` renders the three robot cameras from an **independently audited** trajectory (`result.json`, `independent_verification.json`, and trace):
+## LeRobot dataset export
+
+Large datasets and raw recordings are **not stored in Git**. The export pipeline produces **LeRobot v3.0** datasets (`robot_type = opennero_dual7_absolute_position`, 15 fps):
+
+- `observation.images.head` `[3, 480, 768]`, `observation.images.left_wrist` and `observation.images.right_wrist` `[3, 480, 640]`;
+- `observation.state` and `action` (16-dim joint positions + gripper widths), timestamp/frame/episode indices;
+- Metadata flags explicitly identify simulation origin (`action_recorded_mask = 0`, no fake CAN timestamps).
+
+`capture_tidy_dataset_v2.py` only accepts trajectories that passed the independent auditor (`independent_verification.json` required) and applies the layout's `visual` lighting/material block to the renderer only (physics attributes and cameras untouched):
 
 ```bash
 $OPENNERO_PYTHON scripts/capture_tidy_dataset_v2.py \
@@ -221,10 +273,39 @@ $OPENNERO_PYTHON scripts/capture_tidy_dataset_v2.py \
 $OPENNERO_PYTHON scripts/export_sim_lerobot.py --capture /path/to/capture_out --output /path/to/lerobot_dataset
 ```
 
-Datasets are exported in **LeRobot v3.0** format (`robot_type = opennero_dual7_absolute_position`, 15 Hz, three RGB camera streams, 16-dim `observation.state` and `action`). Large datasets and raw recordings are intentionally not stored in this Git repository.
+`export_sim_lerobot.py` uses a bundled `dataset_alignment.py` and imports `lerobot` from your environment; set `OPENNERO_PLATFORM_ROOT` only if `lerobot` lives in a non-standard external package root.
 
 ---
 
-## License and Acknowledgments
+## Repository structure
 
-Code is released under the MIT License (see `LICENSE`). Third-party frameworks (Isaac Sim, Isaac Lab, cuRobo, pinocchio, coal, LeRobot) remain under their respective licenses and are not vendored here.
+```text
+assets/
+  props_usd/                  Tabletop props, 3-drawer cabinet, trash bin, wooden mug rack (USD + payloads)
+  textures/                   Seeded tabletop wood/material textures
+  converted-isaac6-standalone/  Self-contained Open Nero dual-arm USD + geometry payload
+  robot_description/          Source URDF and collision/visual meshes for cuRobo & FK
+config/                       Measured camera capture profiles and kinematic offset config
+docs/media/                   Showcase highlight GIFs and workstation schematic SVG
+examples/hold_policy.py       Minimal policy factory template
+layouts/
+  default.json                Single-object-per-fixture layout for --scenario runs
+  drawer_pick_place/          Task 1 layouts (official generated splits + showcase/ exact JSONs)
+  drawer_mug_rack/            Task 2 tidy2x layouts + generator reach grids
+scenes/                       Layered USD scene files (all internal @...@ refs relative to repo)
+scripts/
+  curobo_tasks2.py            Physics expert task runner, trajectory & replay exporter
+  audit_prop_run.py           Independent trace auditor
+  tidy_eval_env_v2.py         Closed-loop policy environment (15 Hz)
+  score_tidy_run.py           State-only scorer (called inside eval env + standalone CLI)
+  gen_drawer_pick_place.py    Task 1 layout generator
+  gen_tidy_layout_v2.py       Task 2 layout generator (+ shared gen_tidy_layout.py and reach grids)
+  capture_tidy_dataset_v2.py  Multi-camera dataset capture from verified episodes
+  export_sim_lerobot.py       LeRobot v3.0 exporter
+  run_expert.sh / run_eval.sh Clean repo-relative entrypoint wrappers
+splits/                       Official train/val/test seed layout manifests
+```
+
+## License and acknowledgments
+
+Released under the **MIT License** (see [LICENSE](LICENSE)). Isaac Sim, Isaac Lab, cuRobo, pinocchio, coal, and LeRobot remain under their respective upstream licenses and are not redistributed as source here.
