@@ -48,11 +48,11 @@ Each GIF shows a complete verified rollout from start to finish, uniformly time-
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="docs/media/task1_s6352.gif" width="100%" alt="Drawer Pick-and-Place with bimanual handover"/></td>
+    <td width="50%" align="center"><img src="docs/media/task1_s6337.gif" width="100%" alt="Drawer Pick-and-Place with bimanual handover"/></td>
     <td width="50%" align="center"><img src="docs/media/task2_s2090.gif" width="100%" alt="Drawer and Mug Hanging"/></td>
   </tr>
   <tr valign="top">
-    <td><b>Drawer Pick-and-Place</b> · right-arm pickup handed over to left arm into top drawer + stapler placement (<a href="layouts/drawer_pick_place/showcase/tidy6x_s6352.json">layout</a>)</td>
+    <td><b>Drawer Pick-and-Place</b> · bimanual handover into mid drawer plus other drawer placements (<a href="layouts/drawer_pick_place/showcase/tidy6x_s6337.json">layout</a>)</td>
     <td><b>Drawer + Mug Hanging</b> · wrist-roll mug hanging plus drawer placement (<a href="layouts/drawer_mug_rack/showcase/tidy2x_s2090_d1.json">layout</a>)</td>
   </tr>
 </table>
@@ -62,8 +62,8 @@ Each GIF shows a complete verified rollout from start to finish, uniformly time-
 
 | Drawer Pick-and-Place (handover) | Drawer Pick-and-Place (handover) |
 | --- | --- |
-| ![s6030](docs/media/task1_s6030.gif) | ![s6337](docs/media/task1_s6337.gif) |
-| [`tidy6x_s6030.json`](layouts/drawer_pick_place/showcase/tidy6x_s6030.json) | [`tidy6x_s6337.json`](layouts/drawer_pick_place/showcase/tidy6x_s6337.json) |
+| ![s6030](docs/media/task1_s6030.gif) | ![s6352](docs/media/task1_s6352.gif) |
+| [`tidy6x_s6030.json`](layouts/drawer_pick_place/showcase/tidy6x_s6030.json) | [`tidy6x_s6352.json`](layouts/drawer_pick_place/showcase/tidy6x_s6352.json) |
 
 | Drawer + Mug Hanging (4 subgoals) | Drawer + Mug Hanging (mirrored layout) |
 | --- | --- |
