@@ -1,23 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Inter, Segoe UI, Arial, sans-serif">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#5b6b73"/>
-    </marker>
-    <pattern id="wood" width="16" height="16" patternUnits="userSpaceOnUse">
-      <rect width="16" height="16" fill="#f4ede1"/>
-      <path d="M0 4 H16 M0 11 H16" stroke="#eadfce" stroke-width="1"/>
-    </pattern>
-  </defs>
-
   <rect x="0" y="0" width="900" height="430" rx="14" fill="#f8faf9" stroke="#e1e7e3"/>
 
-  <!-- Title -->
   <text x="28" y="36" font-size="15" font-weight="700" fill="#17221d">Open Nero workstation — top-down schematic</text>
   <text x="28" y="57" font-size="12" fill="#5f6d66">Coordinates in robot base frame (metres) · layout positions randomised per seed</text>
 
   <!-- Table -->
-  <rect x="70" y="82" width="560" height="270" rx="8" fill="url(#wood)" stroke="#cbbba3" stroke-width="1.5"/>
-  <text x="84" y="102" font-size="11" fill="#8a7a62" font-weight="600">TABLE SURFACE (z = 0.80 m)</text>
+  <rect x="70" y="82" width="560" height="270" rx="8" fill="#f6efe3" stroke="#cbbba3" stroke-width="1.5"/>
+  <line x1="70" y1="142" x2="630" y2="142" stroke="#eee4d4"/>
+  <line x1="70" y1="202" x2="630" y2="202" stroke="#eee4d4"/>
+  <line x1="70" y1="262" x2="630" y2="262" stroke="#eee4d4"/>
+  <line x1="70" y1="322" x2="630" y2="322" stroke="#eee4d4"/>
+  <text x="84" y="103" font-size="11" fill="#8a7a62" font-weight="600">TABLE SURFACE (z = 0.80 m)</text>
 
   <!-- Robot bases at near edge -->
   <rect x="170" y="352" width="64" height="26" rx="5" fill="#2b353d"/>
@@ -26,40 +19,42 @@
   <text x="498" y="369" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">R ARM</text>
 
   <!-- Head camera FOV wedge -->
-  <polygon points="350,354 165,115 535,115" fill="#145c4b" fill-opacity="0.10" stroke="#145c4b" stroke-opacity="0.45" stroke-dasharray="5 4"/>
-  <rect x="322" y="350" width="56" height="14" rx="3" fill="#145c4b"/>
-  <text x="350" y="344" font-size="11" font-weight="700" fill="#145c4b" text-anchor="middle">HEAD CAMERA · HFOV 64.9°</text>
+  <polygon points="350,352 150,108 490,108" fill="#dcefe7" fill-opacity="0.75" stroke="#145c4b" stroke-opacity="0.4" stroke-dasharray="5 4"/>
+  <rect x="320" y="346" width="60" height="14" rx="3" fill="#145c4b"/>
+  <rect x="268" y="326" width="164" height="20" rx="4" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="350" y="340" font-size="10.5" font-weight="700" fill="#145c4b" text-anchor="middle">HEAD · HFOV 64.9°</text>
 
   <!-- Handover zone -->
-  <circle cx="215" cy="252" r="26" fill="none" stroke="#c2852b" stroke-width="1.8" stroke-dasharray="4 3"/>
-  <text x="215" y="256" font-size="10" fill="#a66e1c" text-anchor="middle" font-weight="700">HO</text>
-  <text x="215" y="294" font-size="10" fill="#a66e1c" text-anchor="middle">handover area</text>
+  <circle cx="205" cy="250" r="25" fill="#fff8ec" stroke="#c2852b" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="205" y="254" font-size="11" fill="#a66e1c" text-anchor="middle" font-weight="700">HO</text>
+  <rect x="155" y="280" width="100" height="17" rx="4" fill="#ffffff" fill-opacity="0.85"/>
+  <text x="205" y="292" font-size="10" fill="#a66e1c" text-anchor="middle">handover area</text>
 
   <!-- Tabletop objects -->
-  <g>
-    <rect x="130" y="188" width="18" height="26" rx="5" fill="#d9774f" stroke="#a94f2d"/>
-    <rect x="258" y="170" width="30" height="22" rx="4" fill="#4b5563"/>
-    <circle cx="196" cy="150" r="10" fill="#2e7d6b"/>
-  </g>
+  <rect x="126" y="174" width="18" height="26" rx="5" fill="#d9774f" stroke="#a94f2d"/>
+  <rect x="248" y="162" width="30" height="22" rx="4" fill="#4b5563"/>
+  <circle cx="186" cy="132" r="10" fill="#2e7d6b"/>
 
-  <!-- Cabinet -->
+  <!-- Cabinet (outside cone overlap, with clean label pill) -->
   <g>
-    <rect x="430" y="92" width="118" height="88" rx="6" fill="#ffffff" stroke="#9aa7a1" stroke-width="1.5"/>
-    <line x1="430" y1="121" x2="548" y2="121" stroke="#cfd6d2"/>
-    <line x1="430" y1="150" x2="548" y2="150" stroke="#cfd6d2"/>
-    <circle cx="489" cy="106" r="6" fill="#dc4b3e"/>
-    <circle cx="489" cy="135" r="6" fill="#eab932"/>
-    <circle cx="489" cy="165" r="6" fill="#3b6fd4"/>
-    <text x="489" y="197" font-size="11" font-weight="700" fill="#24352e" text-anchor="middle">3-DRAWER CABINET</text>
-    <text x="489" y="212" font-size="10" fill="#5f6d66" text-anchor="middle">top / mid / bottom (red / yellow / blue)</text>
+    <rect x="482" y="88" width="120" height="86" rx="6" fill="#ffffff" stroke="#8d9c94" stroke-width="1.5"/>
+    <line x1="482" y1="116" x2="602" y2="116" stroke="#cfd6d2"/>
+    <line x1="482" y1="145" x2="602" y2="145" stroke="#cfd6d2"/>
+    <circle cx="542" cy="102" r="6" fill="#dc4b3e"/>
+    <circle cx="542" cy="130" r="6" fill="#eab932"/>
+    <circle cx="542" cy="159" r="6" fill="#3b6fd4"/>
+    <rect x="464" y="182" width="156" height="34" rx="5" fill="#ffffff" stroke="#e1e7e3"/>
+    <text x="542" y="196" font-size="10.5" font-weight="700" fill="#24352e" text-anchor="middle">3-DRAWER CABINET</text>
+    <text x="542" y="210" font-size="9.5" fill="#5f6d66" text-anchor="middle">top/mid/bottom · red/yellow/blue</text>
   </g>
 
   <!-- Mug rack -->
   <g>
-    <rect x="82" y="248" width="46" height="56" rx="5" fill="#7b5537" stroke="#5e3e26"/>
-    <circle cx="98" cy="264" r="5" fill="#4a2f1d"/>
-    <circle cx="112" cy="288" r="5" fill="#4a2f1d"/>
-    <text x="105" y="320" font-size="10" font-weight="700" fill="#5e3e26" text-anchor="middle">MUG RACK</text>
+    <rect x="84" y="222" width="46" height="52" rx="5" fill="#7b5537" stroke="#5e3e26"/>
+    <circle cx="99" cy="238" r="5" fill="#4a2f1d"/>
+    <circle cx="114" cy="260" r="5" fill="#4a2f1d"/>
+    <rect x="72" y="298" width="70" height="18" rx="4" fill="#ffffff" fill-opacity="0.9"/>
+    <text x="107" y="311" font-size="10" font-weight="700" fill="#5e3e26" text-anchor="middle">MUG RACK</text>
   </g>
 
   <!-- Right side spec panel -->
