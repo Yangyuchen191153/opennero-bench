@@ -48,11 +48,11 @@ Each GIF shows a complete verified rollout from start to finish, uniformly time-
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="docs/media/task1_s6479.gif" width="100%" alt="Drawer Pick-and-Place with two bimanual handovers"/></td>
+    <td width="50%" align="center"><img src="docs/media/task1_s6426.gif" width="100%" alt="Drawer Pick-and-Place on wood grain with bimanual handover"/></td>
     <td width="50%" align="center"><img src="docs/media/task2_s2090.gif" width="100%" alt="Drawer and Mug Hanging"/></td>
   </tr>
   <tr valign="top">
-    <td><b>Drawer Pick-and-Place</b> · three objects into all three drawers with two bimanual handovers (<a href="layouts/drawer_pick_place/showcase/tidy6x_s6479.json">layout</a>)</td>
+    <td><b>Drawer Pick-and-Place</b> · natural walnut tabletop with bimanual handover and drawer placements (<a href="layouts/drawer_pick_place/showcase/tidy6x_s6426.json">layout</a>)</td>
     <td><b>Drawer + Mug Hanging</b> · wrist-roll mug hanging plus drawer placement (<a href="layouts/drawer_mug_rack/showcase/tidy2x_s2090_d1.json">layout</a>)</td>
   </tr>
 </table>
