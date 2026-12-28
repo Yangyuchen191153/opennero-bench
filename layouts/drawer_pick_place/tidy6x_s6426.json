@@ -1,0 +1,138 @@
+{
+ "name": "tidy6x_s6426",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    -0.16
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "usb_drive",
+   "xy": [
+    0.298,
+    0.303
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom",
+   "handover": {
+    "xy": [
+     0.28,
+     0.0
+    ],
+    "yaws": [
+     60.0
+    ],
+    "give_yaws": [
+     -45.0,
+     -30.0
+    ],
+    "no_fallback": false,
+    "no_nominal": true
+   }
+  },
+  {
+   "asset": "tape_roll",
+   "xy": [
+    0.348,
+    -0.35
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "eraser_2b",
+   "layer": "top",
+   "xy": [
+    0.625,
+    -0.075
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    -0.075
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "computer_mouse",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    -0.075
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "usb_drive": "electronics",
+  "tape_roll": "stationery",
+  "eraser_2b": "stationery",
+  "lipstick": "medicine",
+  "computer_mouse": "electronics"
+ },
+ "drawer_categories": {
+  "top": "stationery",
+  "mid": "medicine",
+  "bottom": "electronics"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "tape_roll"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": []
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "usb_drive"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6426,
+  "lighting": {
+   "scene_dome_intensity": 834.673,
+   "demo_dome_intensity": 186.816,
+   "demo_key_intensity": 704.244,
+   "demo_key_rotate_xyz_deg": [
+    -46.345,
+    -23.757,
+    7.424
+   ],
+   "demo_key_color": [
+    0.958,
+    0.932,
+    0.914
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.623,
+    0.688,
+    0.623
+   ],
+   "table_roughness": 0.681,
+   "table_texture": "natural_walnut_veneer",
+   "table_tile": 0.986
+  }
+ }
+}

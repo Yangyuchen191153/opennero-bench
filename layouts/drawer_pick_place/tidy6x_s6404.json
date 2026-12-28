@@ -1,0 +1,123 @@
+{
+ "name": "tidy6x_s6404",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.64,
+    -0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "glue_stick",
+   "xy": [
+    0.274,
+    -0.18
+   ],
+   "yaw_deg": 15.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "tissue_pack",
+   "xy": [
+    0.314,
+    -0.334
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "lipstick",
+   "layer": "top",
+   "xy": [
+    0.645,
+    -0.115
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "stapler",
+   "layer": "mid",
+   "xy": [
+    0.645,
+    -0.115
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "usb_white",
+   "layer": "bottom",
+   "xy": [
+    0.645,
+    -0.115
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "glue_stick": "stationery",
+  "tissue_pack": "medicine",
+  "lipstick": "medicine",
+  "stapler": "stationery",
+  "usb_white": "electronics"
+ },
+ "drawer_categories": {
+  "top": "medicine",
+  "mid": "stationery",
+  "bottom": "electronics"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "tissue_pack"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "glue_stick"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": []
+  }
+ ],
+ "visual": {
+  "seed": 6404,
+  "lighting": {
+   "scene_dome_intensity": 925.89,
+   "demo_dome_intensity": 204.397,
+   "demo_key_intensity": 872.387,
+   "demo_key_rotate_xyz_deg": [
+    -25.151,
+    -31.112,
+    32.393
+   ],
+   "demo_key_color": [
+    0.854,
+    0.94,
+    0.953
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.723,
+    0.72,
+    0.693
+   ],
+   "table_roughness": 0.43,
+   "table_texture": "hinoki_planks",
+   "table_tile": 0.741
+  }
+ }
+}

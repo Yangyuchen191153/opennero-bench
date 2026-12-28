@@ -1,0 +1,150 @@
+{
+ "name": "tidy6x_s6431",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.6,
+    0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "usb_drive",
+   "xy": [
+    0.315,
+    -0.287
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top",
+   "handover": {
+    "xy": [
+     0.26,
+     -0.1
+    ],
+    "yaws": [
+     -90.0
+    ],
+    "give_yaws": [
+     90.0,
+     60.0,
+     45.0
+    ],
+    "no_fallback": false,
+    "no_nominal": true
+   }
+  },
+  {
+   "asset": "stapler",
+   "xy": [
+    0.277,
+    0.352
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid"
+  }
+ ],
+ "distractors": [
+  {
+   "asset": "earbuds_case",
+   "xy": [
+    0.266,
+    0.032
+   ],
+   "yaw_deg": 0.0,
+   "z": 0.8
+  }
+ ],
+ "drawer_contents": [
+  {
+   "asset": "battery_box",
+   "layer": "top",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "eraser_2b",
+   "layer": "mid",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "lipstick",
+   "layer": "bottom",
+   "xy": [
+    0.605,
+    0.285
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "usb_drive": "electronics",
+  "stapler": "stationery",
+  "earbuds_case": "electronics",
+  "battery_box": "electronics",
+  "eraser_2b": "stationery",
+  "lipstick": "medicine"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "stationery",
+  "bottom": "medicine"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "usb_drive"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "stapler"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": []
+  }
+ ],
+ "visual": {
+  "seed": 6431,
+  "lighting": {
+   "scene_dome_intensity": 794.615,
+   "demo_dome_intensity": 162.81,
+   "demo_key_intensity": 605.568,
+   "demo_key_rotate_xyz_deg": [
+    -33.979,
+    -13.788,
+    7.451
+   ],
+   "demo_key_color": [
+    0.92,
+    0.98,
+    0.956
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.798,
+    0.863,
+    0.853
+   ],
+   "table_roughness": 0.548,
+   "table_texture": "black_walnut_veneer_01",
+   "table_tile": 0.903
+  }
+ }
+}

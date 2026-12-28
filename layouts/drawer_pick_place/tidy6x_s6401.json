@@ -1,0 +1,127 @@
+{
+ "name": "tidy6x_s6401",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.6,
+    0.12
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "hand_cream_tube",
+   "xy": [
+    0.364,
+    0.356
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "usb_white",
+   "xy": [
+    0.258,
+    0.036
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top",
+   "pick_yaws": [
+    -45.0
+   ],
+   "no_nominal": true
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "earbuds_case",
+   "layer": "top",
+   "xy": [
+    0.605,
+    0.205
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "tape_roll",
+   "layer": "mid",
+   "xy": [
+    0.605,
+    0.205
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "lip_balm",
+   "layer": "bottom",
+   "xy": [
+    0.605,
+    0.205
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "hand_cream_tube": "medicine",
+  "usb_white": "electronics",
+  "earbuds_case": "electronics",
+  "tape_roll": "stationery",
+  "lip_balm": "medicine"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "stationery",
+  "bottom": "medicine"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "usb_white"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": []
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "hand_cream_tube"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6401,
+  "lighting": {
+   "scene_dome_intensity": 707.883,
+   "demo_dome_intensity": 126.441,
+   "demo_key_intensity": 836.064,
+   "demo_key_rotate_xyz_deg": [
+    -30.542,
+    -20.721,
+    33.374
+   ],
+   "demo_key_color": [
+    0.897,
+    0.954,
+    0.985
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.801,
+    0.779,
+    0.782
+   ],
+   "table_roughness": 0.824,
+   "table_texture": "black_walnut_veneer_01",
+   "table_tile": 0.91
+  }
+ }
+}

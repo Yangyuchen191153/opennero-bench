@@ -85,6 +85,16 @@ Every reference expert episode must pass `audit_prop_run.py` before demo publica
 - **Cabinet geometry:** handle heights measured on the real cabinet are 60 / 145 / 230 mm above the table. With 5 mm foot pads (`feet_m = 0.005`), simulated handle ball centres sit at 59.7 / 145.0 / 232.3 mm. Some historical showcase layouts (`tidy6x_s6019`, `tidy6x_s6030` and `tidy2x_*` showcase runs) were recorded with 25 mm stand-in foot pads (`feet_m = 0.025`); newly generated official layouts default to `feet_m = 0.005`.
 - **Contact model:** gripper fingers use mimic coupling; objects are retained by contact friction (no object-to-hand welding). Rendering replays measured physical states without advancing physics.
 
+## Current expert demonstrator and layout conventions
+
+The expert runner and v6 layout generator enforce causal inspection and collision safety:
+
+- **Inspect before handover/placement:** in drawer flows the arm opens the drawer and performs `look_into_drawer` first; only then is an object from the other side handed over (`hand_over`) and placed.
+- **Early release heights:** placement releases the object at `PLACE_RELEASE_GAP = 0.015 m` above set-down height; handover set-down releases at `HANDOVER_RELEASE_GAP = 0.015 m` above the table.
+- **Direct handle-to-handle transitions:** after a panel push-close, if the same arm opens the immediately next drawer layer, it moves directly from the panel down to that handle height instead of parking at a high standby pose.
+- **Episode termination on cleared table (`TABLE_CLEARED`):** the demonstrator stops as soon as no unstarted placement tasks (`drawer` with objects) remain; lower look-only survey drawers are not opened for nothing. Empty-category drawers that sit above remaining placements are still opened, inspected and closed.
+- **Stricter layout collision rules (`gen_tidy_layout_v6.py`):** objects and handover waypoints keep the hand and carried object clear of (a) the robot's torso outline, (b) standing tabletop objects and the open drawer beside handover, and (c) hand paths along the opening and closing sweeps of every drawer reached while that object is still on the table (`sweep_clear` / `drawer_sweep`, including the 15°-down wrist for the bottom handle).
+
 ## Quickstart details
 
 Environment variables:
@@ -103,7 +113,7 @@ Run evaluation with policy module or trace replay:
 
 ```bash
 EVAL_ENV=tidy_eval_env_v6.py bash scripts/run_eval.sh \
-    layouts/drawer_pick_place/tidy6x_s75000.json 0 outputs/eval_t1 \
+    layouts/drawer_pick_place/tidy6x_s6400.json 0 outputs/eval_t1 \
     --policy my_policy:make_policy --policy-dir /path/to/policies --render --max-steps 6000
 
 EVAL_ENV=tidy_eval_env_v2.py bash scripts/run_eval.sh \

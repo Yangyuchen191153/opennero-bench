@@ -142,6 +142,14 @@ CAP_EVERY = 16
 # few millimetres past that so the drawer is seated at its stop.
 PUSH_OVERTRAVEL = (0.002, 0.004, 0.006)
 CLOSED_PULL = 0.004
+# Putting an object into a drawer: the last descent stops this far above the height the
+# object is set down at, and the gripper opens there, so the object is let go early
+# instead of being carried all the way down to the drawer floor.
+PLACE_RELEASE_GAP = 0.015
+# Handing an object over: the giver lets go this far above the table. A body that the tilt
+# grasp holds a few degrees off level has a corner below its base, and the path preflight
+# reads that corner as the object being pressed into the table.
+HANDOVER_RELEASE_GAP = 0.015
 
 with launch_simulation(config, launch_args):
     import omni.usd
@@ -727,6 +735,9 @@ with launch_simulation(config, launch_args):
     task_no = {"left": -1, "right": -1}
     # The task whose object each arm's grasp samples report on.
     side_task = {"left": None, "right": None}
+    # An arm that has just pushed a drawer shut stays where it is when the next task opens
+    # the drawer below: it drops to that handle instead of parking first.
+    after_push = {"left": False, "right": False}
     phase_owner = ["right"]
     cab_desired = [0.0] * (len(cabinet.joint_names) if cabinet is not None else 0)
     REC = []
@@ -1635,8 +1646,8 @@ with launch_simulation(config, launch_args):
     def hand_over(giver, handover):
         """The arm on the object's side carries it to the handover spot and leaves it there.
 
-        The object is set down with the grasp it was picked with, a few millimetres above
-        where it stands, and the arm lifts away towards its own side before it parks. A lying
+        The object is set down with the grasp it was picked with, a centimetre and a half
+        above where it stands, and the arm lifts away towards its own side before it parks. A lying
         body keeps its long axis along the hand's approach, so it is laid along the
         heading the layout says the receiver can pick it at and the giver turns the wrist
         to that heading on the way.
@@ -1693,7 +1704,7 @@ with launch_simulation(config, launch_args):
                 print(f"{OBJKEY}: carry heading {heading} failed ({exc}); retrying", flush=True)
                 if attempt == len(headings) - 1:
                     raise
-        low = np.array([above[0], above[1], TABLE_Z + grasp_z + 0.004])
+        low = np.array([above[0], above[1], TABLE_Z + grasp_z + HANDOVER_RELEASE_GAP])
         giver.move_center(low, 0., 0., OBJ["close_w"], 4.0, f"{OBJKEY}.give.lower")
         settle(giver, 60)
         release_grasp(giver)
@@ -1742,8 +1753,17 @@ with launch_simulation(config, launch_args):
         # The bottom handle sits lowest, where a level hand runs out of reach: a wrist
         # angled 15 degrees down keeps the wrist higher and still puts the pads on the ball.
         prefer, restrict = ([1], False) if layer == "bottom" else ([0], True)
-        arm.move_center(tgt + np.array([-0.14, 0, 0.03]), 0., 0., 0.1, 3.0, f"{tag}.standby",
-                        prefer=prefer, restrict=restrict)
+        if after_push[arm.s]:
+            # The hand is still just behind the panel it pushed shut, level with the
+            # handle above this one: it drops straight down to this handle's height
+            # instead of going back to a standby pose first.
+            after_push[arm.s] = False
+            cur = measured_center(arm.s)[0]
+            arm.move_center(np.array([cur[0], tgt[1], tgt[2] + 0.03]), 0., 0., 0.1, 3.0,
+                            f"{tag}.drop", prefer=prefer, restrict=restrict)
+        else:
+            arm.move_center(tgt + np.array([-0.14, 0, 0.03]), 0., 0., 0.1, 3.0, f"{tag}.standby",
+                            prefer=prefer, restrict=restrict)
         arm.rotation = planner.world_pose(arm.s, measured_center(arm.s)[1])[:3, :3].copy()
         arm.move_center(tgt + np.array([0, 0, 0.03]), 0., 0., 0.1, 3.0, f"{tag}.hover")
         arm.move_center(tgt, 0., 0., 0.1, 4.0, f"{tag}.descend")
@@ -1907,7 +1927,9 @@ with launch_simulation(config, launch_args):
                     task_no[other.s] = T.index
                     other.rotation = None
 
-                if handover:
+                # The drawer flow brings the object over only once it has seen what the
+                # drawer holds; the other flows have nothing to look at first.
+                if handover and SCENARIO != "drawer":
                     if other.s != ("left" if obj_xy(grasp_obj)[0][1] > 0 else "right"):
                         raise TaskFailure(f"{OBJ['prop']} is not on the other arm's side of the table")
                     hand_over(other, handover)
@@ -1996,6 +2018,12 @@ with launch_simulation(config, launch_args):
                     except TaskFailure as exc:
                         print("HANDLE_CLEAR_SIDE_SKIPPED", exc, flush=True)
                     look_into_drawer(worker, LAYER, pull_now)
+                    # The object is brought over only now that the drawer has been seen: an
+                    # agent that does not know the drawer beforehand cannot fetch first.
+                    if handover:
+                        if other.s != ("left" if obj_xy(grasp_obj)[0][1] > 0 else "right"):
+                            raise TaskFailure(f"{OBJ['prop']} is not on the other arm's side of the table")
+                        hand_over(other, handover)
                     ensure_object_upright()
                     bp, _ = obj_xy(grasp_obj)
                     # A handed-over object is taken where the layout says it was put down:
@@ -2053,8 +2081,9 @@ with launch_simulation(config, launch_args):
                                          np.array([_entry_x, _place_y, _above[2]]),
                                          _above],
                                         0., 0., OBJ["close_w"], 5.0, "place.approach")
-                    worker.move_center(_place_center, 0., 0., OBJ["close_w"], 4.0, "place.lower")
-                    align_center(worker, _place_center, 0., 0., OBJ["close_w"], "place.align")
+                    _release = _place_center + np.array([0, 0, PLACE_RELEASE_GAP])
+                    worker.move_center(_release, 0., 0., OBJ["close_w"], 4.0, "place.lower")
+                    align_center(worker, _release, 0., 0., OBJ["close_w"], "place.align")
                     # Lower in the SAME pitch-0 orientation (no wrist rotation while holding the
                     # bottle, so it cannot slip/rotate in the pads), release above the drawer
                     # floor and let it drop straight in; retreat above the rim, then sideways.
@@ -2294,9 +2323,21 @@ with launch_simulation(config, launch_args):
                     success = bool(lifted and mouth_down and on_peg)
                 if not args.stop_after_lift:
                     if args.tidy:
-                        # Both arms stay parked high between tasks: the low home pose sweeps
-                        # an elbow over objects that are still waiting on the table.
-                        park(worker, unroll=SCENARIO == 'mugrack')
+                        # The next task opens the drawer below this one with the same arm:
+                        # the hand is already just behind the panel it pushed shut, so it
+                        # stays there and drops to that handle instead of parking first.
+                        nxt = next((s for s in states if not s.started and s is not T), None)
+                        more = any(s.SCENARIO == "drawer" and not s.started for s in states)
+                        if (not PARALLEL and more and nxt is not None
+                                and nxt.worker_side[0] == worker.s
+                                and nxt.SCENARIO in ("drawer", "drawer_survey")
+                                and handle_z(LAYOUT["storage"], nxt.LAYER)
+                                < handle_z(LAYOUT["storage"], LAYER)):
+                            after_push[worker.s] = True
+                        else:
+                            # Both arms stay parked high between tasks: the low home pose
+                            # sweeps an elbow over objects that are still waiting on the table.
+                            park(worker, unroll=SCENARIO == 'mugrack')
                     else:
                         other.joint_move("home", home[other.s].copy(), 0.1, 3.5)
                         if SCENARIO == 'mugrack':

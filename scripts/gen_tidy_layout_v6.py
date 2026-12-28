@@ -27,7 +27,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import gen_tidy_layout as gen
 import gen_tidy_layout_v2 as g2
-from layout_cfg import ASSETS, TABLE_Z, check_layout, handle_z, load_layout, object_radius
+from layout_cfg import (ASSETS, PUSH_OPEN_W, TABLE_Z, check_layout, handle_z, load_layout,
+                        object_radius)
 
 OUT_DIR = ROOT / "layouts" / "drawer_pick_place"
 CELLS = ROOT / "assets" / "grids" / "usable_cells_v5.json"
@@ -45,6 +46,8 @@ MIN_CABINET_X = 0.60     # the closest cabinet cells cannot reach a top-drawer p
 VIEW_HEIGHT_CAP = 0.045  # a taller prop only has to show its lower part to the head camera
 HANDOVER_CHANCE = 0.3    # a task object may stand across the centre line and change hands
 HANDOVER_TRIES = 8       # spots drawn in the middle before the object is left off the table
+HANDOVER_PULL = gen.PULL_NOMINAL + 0.02   # the drawer can run a little past the pull it is held at
+SETDOWN_GAP = 0.015       # the giver lets go this far above the table, as the runtime does
 NEAR_BASE_X = 0.32       # a pick closer to the robot than this comes in from the side
 TORSO_HALF_WIDTH = 0.14  # ... and only directly in front of the body, where the forearm
                          # would otherwise fold onto it; beside it a straight pick is best
@@ -335,66 +338,206 @@ def hand_clear_of_body(centre, side, wrist, yaw_deg, opening):
     return True
 
 
-def pick_body_clear(x, y, asset, target, yaw_deg, side=None):
+def handover_boxes(storage, layer, standing):
+    """What a hand at the handover spot has to stay out of: everything standing on the table
+    and the cabinet with the drawer of `layer` open.
+
+    The handover happens once that drawer has been pulled out and looked into, so both hands
+    work beside an open drawer; gen_tidy_layout's own checks only knew about the drawer of
+    the object being picked."""
+    boxes = [(o["box"][0] - o["box"][2], o["box"][0] + o["box"][2],
+              o["box"][1] - o["box"][3], o["box"][1] + o["box"][3],
+              TABLE_Z, TABLE_Z + o["box"][4]) for o in standing]
+    return boxes + gen.cabinet_boxes(storage, layer, HANDOVER_PULL)
+
+
+def hand_clear_of_boxes(centre, side, wrist, yaw_deg, opening, boxes):
+    """The hand's colliders at `centre`, turned to `yaw_deg`, stay out of `boxes`.
+
+    As in the body test, gen_tidy_layout's hand boxes are only a first pass: a turned
+    hand's box is wider than the hand and reports hits that never happen, so where one
+    touches a box the collider points decide.
+    """
+    hand = gen.hand_boxes(centre, gen.hand_parts(side, wrist, yaw_deg, opening))
+    margin = gen.CLEARANCE
+    touched = [b for b in boxes if any(gen.overlaps(hb, b, margin) for hb in hand)]
+    if not touched:
+        return True
+    c, s = math.cos(math.radians(yaw_deg)), math.sin(math.radians(yaw_deg))
+    M = np.array([[c, -s, 0.0], [s, c, 0.0], [0.0, 0.0, 1.0]]) @ gen.WRIST[wrist]
+    pts = hand_points_thin(side) @ M.T + np.asarray(centre, float)
+    for b in touched:
+        if ((pts[:, 0] > b[0] - margin) & (pts[:, 0] < b[1] + margin)
+                & (pts[:, 1] > b[2] - margin) & (pts[:, 1] < b[3] + margin)
+                & (pts[:, 2] > b[4] - margin) & (pts[:, 2] < b[5] + margin)).any():
+            return False
+    return True
+
+
+def pick_body_clear(x, y, asset, target, yaw_deg, side=None, boxes=None):
     """The pick of `asset` at (x, y) with the hand turned to `yaw_deg` keeps the hand out of
-    the robot's own body, from the standby pose to the top of the lift."""
+    the robot's own body, from the standby pose to the top of the lift; with `boxes` it also
+    keeps the hand, and the object it lifts, out of them."""
     a = ASSETS[asset]
     side = side or ("left" if y > 0 else "right")
     wrist = "tilt" if a.get("grasp") == "tilt" else "level"
-    return all(hand_clear_of_body(centre, side, wrist, yaw_deg, opening)
-               for centre, opening in gen.pick_path(x, y, asset, target, yaw_deg))
+    d = a.get("grasp_dx", 0.015)
+    hx, hy, top = gen.footprint(asset, yaw_deg)
+    reach = max(hx, hy)
+    fx, fy = math.cos(math.radians(yaw_deg)), math.sin(math.radians(yaw_deg))
+    for centre, opening in gen.pick_path(x, y, asset, target, yaw_deg):
+        if not hand_clear_of_body(centre, side, wrist, yaw_deg, opening):
+            return False
+        if boxes is None:
+            continue
+        if not hand_clear_of_boxes(centre, side, wrist, yaw_deg, opening, boxes):
+            return False
+        if opening is not None and opening != gen.OPEN_W:
+            held = (centre[0] + d * fx - reach, centre[0] + d * fx + reach,
+                    centre[1] + d * fy - reach, centre[1] + d * fy + reach,
+                    centre[2] - a["grasp_z"], centre[2] - a["grasp_z"] + top)
+            if any(gen.overlaps(held, b, gen.CLEARANCE) for b in boxes):
+                return False
+    return True
 
 
-def carry_body_clear(asset, xy, heading, side, start=None):
+def carry_body_clear(asset, xy, heading, side, start=None, boxes=None):
     """The giver's hand stays out of the robot's body while it carries `asset` to `xy` and
-    sets it down at `heading`, and while it leaves towards its own side afterwards."""
+    sets it down at `heading`, and while it leaves towards its own side afterwards; with
+    `boxes` the hand and the object it carries also stay out of them."""
     a = ASSETS[asset]
     wrist = "tilt" if a.get("grasp") == "tilt" else "level"
     reach = a["grasp_dx"] if a.get("grasp") == "tilt" else 0.015
     top_z = TABLE_Z + gen.LIFT_Z["drawer"]
     fx, fy = math.cos(math.radians(heading)), math.sin(math.radians(heading))
     above = (xy[0] - reach * fx, xy[1] - reach * fy, top_z)
+    low = (above[0], above[1], TABLE_Z + a["grasp_z"] + SETDOWN_GAP)
     sgn = 1.0 if side == "left" else -1.0
-    centres = [above, (above[0], above[1], TABLE_Z + a["grasp_z"] + 0.004),
-               (above[0], sgn * 0.18, top_z)]
+    # The hand is closed on the object down to the set-down and opens on the way out.
+    closed = [(above, a["close_w"]), (low, a["close_w"])]
+    closed += [((above[0], above[1], above[2] + (low[2] - above[2]) * f), a["close_w"])
+               for f in (1 / 3, 2 / 3)]
+    opened = [((above[0], sgn * 0.18, top_z), gen.OPEN_W)]
     if start is not None:
         for k in range(1, 4):
             f = k / 4
-            centres.append((start[0] + (above[0] - start[0]) * f,
-                            start[1] + (above[1] - start[1]) * f, top_z))
-    return all(hand_clear_of_body(c, side, wrist, heading, a["close_w"]) for c in centres)
+            opened.append(((start[0] + (above[0] - start[0]) * f,
+                            start[1] + (above[1] - start[1]) * f, top_z), a["close_w"]))
+    hx, hy, top = gen.footprint(asset, heading)
+    wide = max(hx, hy)
+    for centre, opening in closed + opened:
+        if not hand_clear_of_body(centre, side, wrist, heading, opening):
+            return False
+        if boxes is None:
+            continue
+        if not hand_clear_of_boxes(centre, side, wrist, heading, opening, boxes):
+            return False
+        if (centre, opening) in closed:
+            held = (centre[0] + reach * fx - wide, centre[0] + reach * fx + wide,
+                    centre[1] + reach * fy - wide, centre[1] + reach * fy + wide,
+                    centre[2] - a["grasp_z"], centre[2] - a["grasp_z"] + top)
+            if any(gen.overlaps(held, b, gen.CLEARANCE) for b in boxes):
+                return False
+    return True
 
 
-def keep_body_clear_headings(asset, entry, giver, receiver, fallbacks, start):
-    """Reduce a handover entry to the headings that keep both hands out of the robot's body.
+def keep_clear_headings(asset, entry, giver, receiver, fallbacks, start, boxes):
+    """Reduce a handover entry to the headings that keep both hands out of the robot's body
+    and out of everything standing on the table and the open drawer.
 
     False when a hand is left without one, in which case the object stays off the table.
     The receiver's straight pick and the giver's own pick headings are dropped from the
-    fallbacks the runtime tries last when they would run into the body.
+    fallbacks the runtime tries last when they would run into the body or the drawer.
     """
     a = ASSETS[asset]
     lying = bool(a.get("axis"))
     x, y = entry["xy"]
+    hx, hy, top = gen.footprint(asset, 0.0)
+    reach = max(hx, hy)
+    standing = (x - reach, x + reach, y - reach, y + reach, TABLE_Z, TABLE_Z + top)
+    if any(gen.overlaps(standing, b, gen.CLEARANCE) for b in boxes):
+        return False
     if entry.get("heading") is not None:
         heading = float(entry["heading"])
-        if not carry_body_clear(asset, entry["xy"], heading, giver, start) \
-                or (lying and not pick_body_clear(x, y, asset, "cabinet", heading, receiver)):
+        if not carry_body_clear(asset, entry["xy"], heading, giver, start, boxes) \
+                or (lying and not pick_body_clear(x, y, asset, "cabinet", heading, receiver, boxes)):
             return False
     give = [v for v in entry.get("give_yaws", ())
-            if carry_body_clear(asset, entry["xy"], v, giver, start)]
+            if carry_body_clear(asset, entry["xy"], v, giver, start, boxes)]
     fallback_ok = bool(fallbacks) and all(
-        carry_body_clear(asset, entry["xy"], v, giver, start) for v in fallbacks)
+        carry_body_clear(asset, entry["xy"], v, giver, start, boxes) for v in fallbacks)
     if not give and not fallback_ok:
         return False
     entry["give_yaws"] = give
     entry["no_fallback"] = not fallback_ok
-    recv = [v for v in entry.get("yaws", ()) if pick_body_clear(x, y, asset, "cabinet", v, receiver)]
-    nominal = lying or pick_body_clear(x, y, asset, "cabinet", 0.0, receiver)
+    recv = [v for v in entry.get("yaws", ())
+            if pick_body_clear(x, y, asset, "cabinet", v, receiver, boxes)]
+    nominal = lying or pick_body_clear(x, y, asset, "cabinet", 0.0, receiver, boxes)
     if not recv and not nominal:
         return False
     if "yaws" in entry:
         entry["yaws"] = recv
     entry["no_nominal"] = not nominal and bool(recv)
+    return True
+
+
+# The runtime prefers a wrist angled 15 degrees down for the bottom handle, which sits
+# lowest; the sweep of that drawer is checked with both wrists.
+gen.WRIST["down15"] = np.array([[math.cos(math.radians(15)), 0.0, math.sin(math.radians(15))],
+                                [0.0, 1.0, 0.0],
+                                [-math.sin(math.radians(15)), 0.0, math.cos(math.radians(15))]])
+
+
+@functools.lru_cache(maxsize=None)
+def drawer_sweep(cx, cy, feet, layer, closing, wrist):
+    """The hand's boxes along the moves that open `layer`'s drawer, pull it out and let go
+    of its handle, or along the ones that push it shut again.
+
+    An object that stands in that sweep is hit by the fingers opening on the handle or by
+    the hand travelling behind it; no pick-path check looks at those poses."""
+    side = "left" if cy > 0 else "right"
+    hz = TABLE_Z + handle_z({"cabinet": {"feet_m": feet}}, layer)
+    if closing:
+        start = cx - gen.PUSH_PANEL_DX - gen.PULL_NOMINAL - 0.03
+        poses = [(start - gen.PUSH_STANDOFF_DX, hz, PUSH_OPEN_W), (start, hz, PUSH_OPEN_W),
+                 (cx - gen.PUSH_PANEL_DX + 0.006, hz, PUSH_OPEN_W),
+                 (cx - gen.PUSH_PANEL_DX - 0.074, hz, PUSH_OPEN_W)]
+    else:
+        stem = cx - gen.HANDLE_DX + gen.STEM_DX - 0.04
+        poses = [(stem - 0.14, hz + 0.03, gen.OPEN_W), (stem, hz + 0.03, gen.OPEN_W),
+                 (stem, hz, gen.OPEN_W), (stem, hz, 0.012),
+                 (stem - gen.PULL_NOMINAL, hz, 0.012), (stem - gen.PULL_NOMINAL, hz, gen.OPEN_W),
+                 (stem - gen.PULL_NOMINAL - 0.05, hz, gen.OPEN_W)]
+    boxes = []
+    for x, z, opening in poses:
+        boxes += gen.hand_boxes(np.array([x, cy, z]), gen.hand_parts(side, wrist, 0.0, opening))
+    return tuple(boxes)
+
+
+def sweep_clear(box, layer, storage, opened):
+    """The object in `box` does not stand where the hand that opens or closes a drawer
+    travels.
+
+    Only the drawers the episode works are checked, and only against what is still on the
+    table by then: an object of a higher layer has been put away before the lower drawers
+    are touched, and an object of the layer itself is in the drawer before it is pushed
+    shut. `layer` is None for an object that is never picked up."""
+    cx, cy = storage["cabinet"]["xy"]
+    feet = float(storage["cabinet"].get("feet_m", gen.CAB_FEET))
+    order = {name: i for i, name in enumerate(LAYERS)}
+    mine = order[layer] if layer is not None else len(LAYERS)
+    for name in opened:
+        if mine < order[name]:
+            continue
+        for wrist in (("level", "down15") if name == "bottom" else ("level",)):
+            if any(gen.overlaps(hb, box, gen.CLEARANCE)
+                   for hb in drawer_sweep(cx, cy, feet, name, False, wrist)):
+                return False
+            if mine == order[name]:
+                continue
+            if any(gen.overlaps(hb, box, gen.CLEARANCE)
+                   for hb in drawer_sweep(cx, cy, feet, name, True, wrist)):
+                return False
     return True
 
 
@@ -413,15 +556,21 @@ def lint_ok(storage, spots):
     return True
 
 
-def place(rng, storage, entries, camera, placed=()):
+def place(rng, storage, entries, camera, placed=(), opened=None, distractor=None):
     """One spot per (asset, layer, side) entry, anywhere the table allows it.
 
     `side` is +1 or -1 for the half of the table the object stands on, or None for the
     cabinet's own half. An object the table has no room left for is left off it; its drawer
     then holds nothing to match and the episode only opens it, looks in and closes it again.
+    `opened` lists the drawers the episode works and `distractor` names the object that is
+    never picked up; both are worked out from `entries` when they are not given.
     """
     placed = list(placed)
     cabinet_side = 1.0 if storage["cabinet"]["xy"][1] >= 0 else -1.0
+    if opened is None:
+        order = {name: i for i, name in enumerate(LAYERS)}
+        wanted = [e[1] for e in entries if len(e) == 3 and e[1] in order and e[0] != distractor]
+        opened = LAYERS[:max((order[name] for name in wanted), default=0) + 1]
     for entry in entries:
         asset, layer, side = entry if len(entry) == 3 else (entry[0], entry[1], None)
         side = cabinet_side if side is None else side
@@ -442,6 +591,9 @@ def place(rng, storage, entries, camera, placed=()):
             box = (x, y, hx, hy, top)
             if not gen.inside_view(*camera, (x, y, hx, hy, min(top, VIEW_HEIGHT_CAP))) \
                     or hits_cabinet(box, storage):
+                continue
+            if not sweep_clear((x - hx, x + hx, y - hy, y + hy, TABLE_Z, TABLE_Z + top),
+                               None if asset == distractor else layer, storage, opened):
                 continue
             # The lint's own rules, centre based: nothing spawns inside the cabinet, and
             # nothing in the cabinet's band stands where the open drawer comes out over it.
@@ -512,18 +664,23 @@ def build(seed, swap=None, extras=False, attempts=PLACE_ATTEMPTS, handovers=True
         entries.append((asset, layer, -cabinet_side if far else None))
     if extra:
         entries.append((extra, "bottom", None))
+    order = {name: i for i, name in enumerate(LAYERS)}
+    wanted = [layer for asset, layer, _ in entries if layer in order and asset != extra]
+    opened = LAYERS[:max((order[name] for name in wanted), default=0) + 1]
     placed = []
     for attempt in range(attempts):
-        candidate = place(random.Random(f"{seed}/v6/spots/{attempt}"), storage, entries, camera)
+        candidate = place(random.Random(f"{seed}/v6/spots/{attempt}"), storage, entries, camera,
+                          opened=opened, distractor=extra)
         if len(candidate) > len(placed):
             placed = candidate
         if len(placed) == len(entries):
             break
     if handovers:
         # An object across the centre line is brought to the middle by the arm on its side
-        # and taken from there by the arm on the cabinet's side. Without a free spot in the
-        # middle it cannot be finished, so it stays off the table.
-        kept = []
+        # and taken from there by the arm on the cabinet's side. The handover happens once
+        # the drawer is open, so a middle that the open drawer or the other objects leave no
+        # room in sends the object back to the cabinet's side of the table instead.
+        kept, homeless = [], []
         for spot in placed:
             if spot["far"] and category_of(spot["asset"]) in drawer_categories.values():
                 obj = {"asset": spot["asset"], "target": "cabinet", "layer": spot["layer"]}
@@ -539,10 +696,11 @@ def build(seed, swap=None, extras=False, attempts=PLACE_ATTEMPTS, handovers=True
                 # band offers first is often too close for a hand turned sideways, so a few
                 # are drawn before the object is left off the table.
                 entry = None
+                boxes = handover_boxes(storage, spot["layer"], placed)
                 for attempt in range(HANDOVER_TRIES):
                     found = gen.handover_spot(
                         random.Random(f"{seed}/v6/handover/{spot['asset']}/{attempt}"),
-                        obj, storage, kept)
+                        obj, storage, placed)
                     if found is None:
                         break
                     xy, candidate = found[1]["xy"], dict(found[1])
@@ -559,14 +717,32 @@ def build(seed, swap=None, extras=False, attempts=PLACE_ATTEMPTS, handovers=True
                         candidate["yaws"] = ([sign[receiver] * 90.0]
                                              + sorted([v for v in recv if v * sign[receiver] > 0]
                                                       or recv, key=lambda v: -abs(v))[:3])
-                    if keep_body_clear_headings(spot["asset"], candidate, giver, receiver,
-                                                fallbacks, spot["xy"]):
+                    if keep_clear_headings(spot["asset"], candidate, giver, receiver,
+                                           fallbacks, spot["xy"], boxes):
                         entry = candidate
                         break
                 if entry is None:
+                    homeless.append(spot)
                     continue
                 spot["handover"] = entry
             kept.append(spot)
+        for spot in homeless:
+            # The middle of the table is free while the layout is planned, but an object
+            # stands there for the length of a handover, so the search treats every
+            # handover spot as taken as well.
+            taken = list(kept)
+            for other in kept:
+                if other.get("handover"):
+                    x, y = other["handover"]["xy"]
+                    hx, hy, top = gen.footprint(other["asset"], 0.0)
+                    taken.append({"xy": [x, y], "asset": other["asset"], "target": "cabinet",
+                                  "layer": other["layer"], "yaw_deg": 0.0, "far": False,
+                                  "box": (x, y, max(hx, hy), max(hx, hy), top)})
+            rehomed = place(random.Random(f"{seed}/v6/rehome/{spot['asset']}"), storage,
+                            [(spot["asset"], spot["layer"], None)], camera, placed=taken,
+                            opened=opened, distractor=extra)
+            if len(rehomed) > len(taken):
+                kept.append(rehomed[-1])
         placed = kept
     objects, distractors, tasks = [], [], {layer: [] for layer in LAYERS}
     for spot in placed:

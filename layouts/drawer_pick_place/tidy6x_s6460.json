@@ -1,0 +1,148 @@
+{
+ "name": "tidy6x_s6460",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.64,
+    0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "usb_white",
+   "xy": [
+    0.368,
+    -0.039
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top",
+   "handover": {
+    "xy": [
+     0.26,
+     -0.02
+    ],
+    "yaws": [
+     -90.0
+    ],
+    "give_yaws": [
+     90.0,
+     60.0,
+     45.0
+    ],
+    "no_fallback": false,
+    "no_nominal": true
+   }
+  },
+  {
+   "asset": "hand_cream_tube",
+   "xy": [
+    0.304,
+    0.347
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid"
+  }
+ ],
+ "distractors": [
+  {
+   "asset": "battery_box",
+   "xy": [
+    0.258,
+    0.1
+   ],
+   "yaw_deg": 0.0,
+   "z": 0.8
+  }
+ ],
+ "drawer_contents": [
+  {
+   "asset": "earbuds_case",
+   "layer": "top",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "stapler",
+   "layer": "bottom",
+   "xy": [
+    0.645,
+    0.285
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "usb_white": "electronics",
+  "hand_cream_tube": "medicine",
+  "battery_box": "electronics",
+  "earbuds_case": "electronics",
+  "lipstick": "medicine",
+  "stapler": "stationery"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "medicine",
+  "bottom": "stationery"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "usb_white"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "hand_cream_tube"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": []
+  }
+ ],
+ "visual": {
+  "seed": 6460,
+  "lighting": {
+   "scene_dome_intensity": 1079.634,
+   "demo_dome_intensity": 193.746,
+   "demo_key_intensity": 579.545,
+   "demo_key_rotate_xyz_deg": [
+    -34.216,
+    -17.956,
+    8.493
+   ],
+   "demo_key_color": [
+    0.957,
+    0.92,
+    0.875
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.695,
+    0.683,
+    0.758
+   ],
+   "table_roughness": 0.741
+  }
+ }
+}

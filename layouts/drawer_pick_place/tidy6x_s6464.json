@@ -1,0 +1,136 @@
+{
+ "name": "tidy6x_s6464",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.6,
+    -0.12
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "stapler",
+   "xy": [
+    0.244,
+    -0.304
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "medicine_bottle_white",
+   "xy": [
+    0.252,
+    -0.076
+   ],
+   "yaw_deg": 30.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "battery_box",
+   "xy": [
+    0.37,
+    -0.352
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "tape_roll",
+   "layer": "top",
+   "xy": [
+    0.605,
+    -0.035
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.605,
+    -0.035
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "earbuds_case",
+   "layer": "bottom",
+   "xy": [
+    0.605,
+    -0.035
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "stapler": "stationery",
+  "medicine_bottle_white": "medicine",
+  "battery_box": "electronics",
+  "tape_roll": "stationery",
+  "lipstick": "medicine",
+  "earbuds_case": "electronics"
+ },
+ "drawer_categories": {
+  "top": "stationery",
+  "mid": "medicine",
+  "bottom": "electronics"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "stapler"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "medicine_bottle_white"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "battery_box"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6464,
+  "lighting": {
+   "scene_dome_intensity": 1035.233,
+   "demo_dome_intensity": 193.617,
+   "demo_key_intensity": 922.221,
+   "demo_key_rotate_xyz_deg": [
+    -34.93,
+    -21.756,
+    9.167
+   ],
+   "demo_key_color": [
+    0.969,
+    0.933,
+    0.865
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.793,
+    0.81,
+    0.851
+   ],
+   "table_roughness": 0.377,
+   "table_texture": "grey_oak_veneer_01",
+   "table_tile": 0.849
+  }
+ }
+}

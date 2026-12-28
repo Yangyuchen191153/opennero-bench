@@ -1,0 +1,140 @@
+{
+ "name": "tidy6x_s6445",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    0.16
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "eraser_2b",
+   "xy": [
+    0.369,
+    0.375
+   ],
+   "yaw_deg": -30.0,
+   "target": "cabinet",
+   "layer": "top"
+  },
+  {
+   "asset": "iodine_bottle",
+   "xy": [
+    0.243,
+    0.281
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom"
+  },
+  {
+   "asset": "earbuds_case",
+   "xy": [
+    0.3,
+    0.031
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "mid",
+   "pick_yaws": [
+    -45.0
+   ],
+   "no_nominal": true
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "tape_roll",
+   "layer": "top",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "usb_white",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "lipstick",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    0.245
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "eraser_2b": "stationery",
+  "iodine_bottle": "medicine",
+  "earbuds_case": "electronics",
+  "tape_roll": "stationery",
+  "usb_white": "electronics",
+  "lipstick": "medicine"
+ },
+ "drawer_categories": {
+  "top": "stationery",
+  "mid": "electronics",
+  "bottom": "medicine"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": [
+    "eraser_2b"
+   ]
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "earbuds_case"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "iodine_bottle"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6445,
+  "lighting": {
+   "scene_dome_intensity": 1075.236,
+   "demo_dome_intensity": 114.33,
+   "demo_key_intensity": 523.036,
+   "demo_key_rotate_xyz_deg": [
+    -42.456,
+    -29.046,
+    16.945
+   ],
+   "demo_key_color": [
+    0.892,
+    0.974,
+    0.986
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.742,
+    0.749,
+    0.737
+   ],
+   "table_roughness": 0.858,
+   "table_texture": "oak_veneer_01",
+   "table_tile": 0.813
+  }
+ }
+}

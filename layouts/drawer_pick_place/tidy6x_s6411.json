@@ -1,0 +1,140 @@
+{
+ "name": "tidy6x_s6411",
+ "storage": {
+  "cabinet": {
+   "xy": [
+    0.62,
+    -0.2
+   ],
+   "yaw_deg": 180.0,
+   "feet_m": 0.005
+  }
+ },
+ "objects": [
+  {
+   "asset": "hand_cream_tube",
+   "xy": [
+    0.244,
+    -0.205
+   ],
+   "yaw_deg": 60.0,
+   "target": "cabinet",
+   "layer": "mid"
+  },
+  {
+   "asset": "stapler",
+   "xy": [
+    0.37,
+    0.367
+   ],
+   "yaw_deg": 0.0,
+   "target": "cabinet",
+   "layer": "bottom",
+   "handover": {
+    "xy": [
+     0.28,
+     0.0
+    ],
+    "yaws": [
+     90.0,
+     60.0
+    ],
+    "give_yaws": [
+     -90.0,
+     -45.0,
+     -30.0
+    ],
+    "no_fallback": false,
+    "no_nominal": true
+   }
+  }
+ ],
+ "distractors": [],
+ "drawer_contents": [
+  {
+   "asset": "battery_box",
+   "layer": "top",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 1.0043
+  },
+  {
+   "asset": "lipstick",
+   "layer": "mid",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 0.917
+  },
+  {
+   "asset": "eraser_2b",
+   "layer": "bottom",
+   "xy": [
+    0.625,
+    -0.115
+   ],
+   "z": 0.8317
+  }
+ ],
+ "categories": {
+  "hand_cream_tube": "medicine",
+  "stapler": "stationery",
+  "battery_box": "electronics",
+  "lipstick": "medicine",
+  "eraser_2b": "stationery"
+ },
+ "drawer_categories": {
+  "top": "electronics",
+  "mid": "medicine",
+  "bottom": "stationery"
+ },
+ "tasks": [
+  {
+   "layer": "top",
+   "objects": []
+  },
+  {
+   "layer": "mid",
+   "objects": [
+    "hand_cream_tube"
+   ]
+  },
+  {
+   "layer": "bottom",
+   "objects": [
+    "stapler"
+   ]
+  }
+ ],
+ "visual": {
+  "seed": 6411,
+  "lighting": {
+   "scene_dome_intensity": 708.429,
+   "demo_dome_intensity": 108.697,
+   "demo_key_intensity": 633.294,
+   "demo_key_rotate_xyz_deg": [
+    -38.535,
+    -22.9,
+    31.402
+   ],
+   "demo_key_color": [
+    0.873,
+    0.943,
+    0.982
+   ]
+  },
+  "materials": {
+   "table_color": [
+    0.948,
+    0.884,
+    0.9
+   ],
+   "table_roughness": 0.875,
+   "table_texture": "american_walnut_veneer",
+   "table_tile": 0.97
+  }
+ }
+}

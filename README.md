@@ -30,7 +30,7 @@ OpenNero Bench is a tabletop bimanual manipulation benchmark for **AgileX Open N
 
 Each drawer of a three-drawer cabinet contains an **exemplar object** representing a category, and tabletop objects must be sorted into drawers by category. The task instruction is stated at a general level and never reveals which category belongs to which drawer.
 
-Because a drawer's contents are hidden again once it closes, a policy cannot solve the task by inspecting a single frame. It must open and inspect drawers, remember the category-to-drawer correspondence across the episode, understand category similarity beyond identical instances, and reason about which tabletop objects belong in each drawer — or open, inspect and close a drawer without placing anything when no matching object is present. Unrelated distractors must remain undisturbed.
+Because a drawer's contents are hidden again once it closes, a policy cannot solve the task by inspecting a single frame. It must inspect a drawer's contents before bringing objects for it, remember the category-to-drawer correspondence after drawers close, and understand category similarity beyond identical instances. While tabletop objects still need putting away, drawers must be checked for a match and closed again; once nothing on the table remains to place, the episode is complete. Unrelated distractors must remain undisturbed.
 
 > *Tidy the table: open the drawers from the top down, see what is already in each, put in the objects of the same kind and close it again; stop once nothing is left on the table.*
 
